@@ -1,0 +1,44 @@
+/* Mark's Games: the hub page. System fonts only, no outside requests. */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { background: #0e1013; }
+body {
+  min-height: 100vh; color: #e8ecf2;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  background: radial-gradient(ellipse at 50% -10%, #2a1a10 0%, #0e1013 60%);
+  padding: max(28px, env(safe-area-inset-top)) max(18px, env(safe-area-inset-right)) max(28px, env(safe-area-inset-bottom)) max(18px, env(safe-area-inset-left));
+}
+header { text-align: center; margin: 12px 0 34px; }
+.logo { font-size: clamp(44px, 9vw, 92px); font-weight: 900; font-style: italic; letter-spacing: 2px; line-height: 1; transform: skewX(-8deg); white-space: nowrap; }
+.logo .la { color: #fff; text-shadow: 3px 3px 0 #ff6a13, 6px 6px 0 #000; }
+.logo .lb { color: #ff6a13; margin-left: 0.22em; text-shadow: 3px 3px 0 #000, 0 0 20px rgba(255,106,19,0.35); }
+.sub { margin-top: 14px; font-size: clamp(11px, 1.6vw, 14px); font-weight: 800; letter-spacing: 6px; color: #ff9a4d; }
+.cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; max-width: 1180px; margin: 0 auto; }
+.card {
+  --c: #ff6a13;
+  display: flex; flex-direction: column; text-decoration: none; color: inherit;
+  background: #171a1f; border: 1px solid #2a2f37; border-top: 4px solid var(--c); border-radius: 12px; overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.45); transition: transform 0.15s ease, border-color 0.15s ease;
+}
+.card.snow { --c: #5fb2ff; } .card.dolomite { --c: #f2c200; } .card.mx { --c: #ff6a13; }
+.card img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: #222; }
+.body { display: flex; flex-direction: column; gap: 10px; padding: 18px 20px 22px; flex: 1; }
+h2 { font-size: clamp(24px, 2.6vw, 32px); font-weight: 900; font-style: italic; letter-spacing: 1px; color: #fff; transform: skewX(-6deg); text-shadow: 2px 2px 0 var(--c); }
+.body p { font-size: 15px; line-height: 1.45; color: #b9c1cc; flex: 1; }
+.play {
+  display: block; text-align: center; margin-top: 6px; padding: 16px 0;
+  font-size: 22px; font-weight: 900; font-style: italic; letter-spacing: 4px; color: #111;
+  background: var(--c); border-radius: 8px; box-shadow: 0 4px 0 rgba(0,0,0,0.55);
+}
+.card:hover, .card:focus-visible { transform: translateY(-4px); border-color: var(--c); outline: none; }
+.card:hover .play, .card:focus-visible .play { filter: brightness(1.12); }
+.card:active { transform: translateY(0); }
+footer { text-align: center; margin: 34px auto 0; max-width: 640px; font-size: 13px; color: #7d8693; line-height: 1.5; }
+@media (max-width: 860px) {
+  .cards { grid-template-columns: 1fr; max-width: 520px; gap: 20px; }
+  header { margin-bottom: 24px; }
+}
+@media (max-width: 520px) {
+  .logo { font-size: 10.5vw; letter-spacing: 1px; }
+  .sub { letter-spacing: 3px; }
+}
+@media (prefers-reduced-motion: reduce) { .card { transition: none; } .card:hover { transform: none; } }
