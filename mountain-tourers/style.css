@@ -5,7 +5,7 @@
 #time{position:absolute;right:26px;top:24px;min-width:200px;background:rgba(14,30,34,.62);padding:12px 16px 12px;border-left:4px solid var(--och)}
 .row{display:flex;justify-content:space-between;align-items:baseline;gap:22px;font-size:19px;font-weight:600}.row span{opacity:.75;font-weight:500}.row.big b{font-size:38px;line-height:1.05;font-weight:700}.row.big span{font-size:19px}
 #split{font-size:20px;font-weight:700;height:0;overflow:hidden;transition:height .2s}#split.on{height:26px}#split.up{color:#ff9d8a}#split.dn{color:#8fe6b0}
-#map{position:absolute;left:28px;top:22px;width:150px;height:210px;filter:drop-shadow(0 1px 3px rgba(0,0,0,.5))}
+#map{position:absolute;left:18px;top:14px}
 #place{position:absolute;left:0;right:0;top:30px;text-align:center;font-size:30px;font-weight:600;opacity:0;transition:opacity .35s}#place.on{opacity:1}
 #msg{position:absolute;left:0;right:0;top:31%;text-align:center;font-size:44px;font-weight:700;opacity:0;transition:opacity .2s}#msg.on{opacity:1}
 #dash{position:absolute;right:30px;bottom:26px;width:320px;height:128px}

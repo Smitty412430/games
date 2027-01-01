@@ -1,6 +1,6 @@
 # Mountain Tourers
 
-Touring cars on the mountain at Bathurst: 6.2 kilometres, up one side and down the other. Race eight computer drivers, chase your own best lap, or race a friend online. It runs in your web browser. No install, no account.
+Touring cars on Tin Whistle Hill, a made-up mountain road: 6.1 kilometres, up one side and down the other, and you can drive it either way round. Race eight computer drivers, chase your own best lap, or race a friend online. It runs in your web browser. No install, no account.
 
 **Needs a keyboard or a controller.** It has no touch controls, so it cannot be played on a phone. It wants a fairly recent computer. The first visit loads about 19 MB. If it feels slow, choose Graphics: medium or low in the menu.
 
@@ -12,7 +12,7 @@ Touring cars on the mountain at Bathurst: 6.2 kilometres, up one side and down t
 
 Good to know:
 
-- Whoever made the room chooses the laps and how quick the computer cars are.
+- Whoever made the room chooses the laps, how quick the computer cars are, and the direction.
 - Each of you keeps your own handling settings.
 - Pausing, or switching to another tab, stops the race for both of you.
 - If the friend who joined leaves, a computer driver takes over their car and the race goes on. If the one who made the room leaves, the race ends. The game tells you either way.
@@ -42,18 +42,16 @@ No names, accounts or messages are sent, and the game keeps no record. Playing a
 | Manual gears, down and up | M, then Q and E | LB and RB |
 | Pause | Esc | Menu |
 
-Settings and best times are saved in this browser only.
+Settings and best times are saved in this browser only. Each direction has its own best time.
 
 ## Credits and licences
 
-- **Track, walls, buildings and woods:** © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), under the [Open Database Licence](https://opendatacommons.org/licenses/odbl/1-0/). The map files here made from it (`track.json`, `terrain.bin`, `houses.bin`, `trees.bin`, `far.bin`, `splat.png` and `farcover.png`) are offered under that same licence.
-- **Heights:** © Spatial Services, State of New South Wales, 31 December 2026 (the date they were taken), under [CC BY 3.0 AU](https://creativecommons.org/licenses/by/3.0/au/). They have been resampled and reshaped for this game. Source: [NSW digital elevation model](https://data.nsw.gov.au/data/dataset/nsw-foundation-spatial-data-framework-elevation-and-depth-digital-elevation-model).
-- **Distant and in-forest heights:** [Terrain Tiles](https://github.com/tilezen/joerd/blob/master/docs/attribution.md). © Commonwealth of Australia (Geoscience Australia) 2017. SRTM data courtesy of the U.S. Geological Survey.
+- **The track, the hill and everything around it** (Tin Whistle Hill) are invented: the road was typed in by hand and the ground made by a program. No map or height data from any real place is used.
 - **Photo surfaces and sky:** [Poly Haven](https://polyhaven.com), CC0.
 - **Code:** built with [three.js](https://threejs.org) (MIT licence, below).
 - **Cars, paint, signs, trees, buildings and crowd** were made for this game. All sound is made by the game as it runs.
 
-This is a home-made game. It is not connected with, or approved by, the circuit, the council, any race or any maker of cars. Every team, driver and sponsor in it is made up.
+This is a home-made game. It is not connected with, or approved by, any real circuit, council, race or maker of cars. Every team, driver, sponsor and corner name in it is made up.
 
 ## three.js licence
 
