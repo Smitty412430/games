@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Space game</title><link rel="icon" href="data:,"><link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three/build/three.module.js"}}</script>
+<script>
+  // Any JavaScript error is shown on screen so it can be reported back.
+  (function () {
+    function show(m) { var b = document.getElementById('err'); if (!b) return setTimeout(function () { show(m); }, 50); b.hidden = false; b.textContent += m + '\n'; }
+    addEventListener('error', function (e) { show(e.message ? e.message + ' (' + (e.filename || '').split('/').pop() + ':' + e.lineno + ')' : 'Failed to load ' + (e.target.src || e.target.href)); }, true);
+    addEventListener('unhandledrejection', function (e) { show(String(e.reason && e.reason.message || e.reason)); });
+  })();
+</script>
+</head>
+<body>
+<canvas id="view"></canvas><canvas id="hud"></canvas><div id="fade"></div>
+<main id="menu" hidden><h1 id="title"></h1><div id="lead"></div><div id="items"></div><p id="note"></p></main>
+<section id="talk" hidden><canvas id="talker"></canvas><div id="said"><p id="saidby"></p><p id="words"></p><div id="replies"></div></div></section>
+<p id="skip" hidden></p>
+<div id="loading"><p>Waking the crew</p></div><pre id="err" hidden></pre>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

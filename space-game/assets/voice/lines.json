@@ -1,0 +1,3050 @@
+{
+"brief1": [
+{
+"f": "brief11",
+"who": "ines",
+"t": "Morning, Lark Four. First flight with the wing today, so here is the plan.",
+"d": 3.67
+}
+],
+"brief2": [
+{
+"f": "brief21",
+"who": "ines",
+"t": "This is the Marigold. Four thousand people on board, and two hundred and eleven days from Second Morning.",
+"d": 5.43
+}
+],
+"brief3": [
+{
+"f": "brief31",
+"who": "ines",
+"t": "You and Harker will fly to the practice range, through three markers, and shoot some targets.",
+"d": 4.49
+}
+],
+"brief4": [
+{
+"f": "brief41",
+"who": "ines",
+"t": "There is a big rock keeping pace with us, just off the engines. Bell says it is harmless.",
+"d": 4.3
+}
+],
+"brief5": [
+{
+"f": "brief51",
+"who": "bell",
+"t": "It is a rock. I have checked it twice.",
+"d": 2.03
+}
+],
+"brief6": [
+{
+"f": "brief61",
+"who": "harker",
+"t": "Stay on my wing, don't shoot me, and we'll be home for breakfast.",
+"d": 2.93
+}
+],
+"drill": [
+{
+"f": "drill1",
+"who": "bell",
+"t": "Alert. Alert. Launch fighters. This is a drill.",
+"d": 2.66
+}
+],
+"clear": [
+{
+"f": "clear1",
+"who": "ines",
+"t": "Lark Four, you are clear to launch. Good hunting.",
+"d": 2.26
+}
+],
+"count": [
+{
+"f": "count1",
+"who": "bell",
+"t": "Launching in three. Two. One.",
+"d": 1.85
+}
+],
+"out": [
+{
+"f": "out1",
+"who": "harker",
+"t": "Take a look behind you, Four. That's home. Try not to scratch it.",
+"d": 2.98
+}
+],
+"form": [
+{
+"f": "form1",
+"who": "harker",
+"t": "Stay close, Four. Follow me to the first marker.",
+"d": 2.37
+}
+],
+"gate": [
+{
+"f": "gate1",
+"who": "harker",
+"t": "That's one. Keep it nice and smooth.",
+"d": 1.5
+},
+{
+"f": "gate2",
+"who": "harker",
+"t": "Good. Next marker is straight ahead.",
+"d": 1.45
+},
+{
+"f": "gate3",
+"who": "harker",
+"t": "And that's the last one. Not bad at all.",
+"d": 1.8
+}
+],
+"targets": [
+{
+"f": "targets1",
+"who": "harker",
+"t": "Three targets ahead. Put your sight on the gold ring, and fire.",
+"d": 2.95
+}
+],
+"thit": [
+{
+"f": "thit1",
+"who": "harker",
+"t": "That's a hit. Find the next one.",
+"d": 1.63
+},
+{
+"f": "thit2",
+"who": "harker",
+"t": "Good shooting. One more to go.",
+"d": 1.2
+}
+],
+"tlock": [
+{
+"f": "tlock1",
+"who": "harker",
+"t": "Use the lance on the last one. Keep it near the middle until it locks, then fire.",
+"d": 4.16
+}
+],
+"tdone": [
+{
+"f": "tdone1",
+"who": "harker",
+"t": "Good shot, Four. You might even be useful.",
+"d": 1.67
+}
+],
+"alert": [
+{
+"f": "alert1",
+"who": "bell",
+"t": "Alert. Alert. Unknown ships approaching.",
+"d": 2.48
+}
+],
+"isdrill": [
+{
+"f": "isdrill1",
+"who": "ines",
+"t": "Bell, is this part of the drill?",
+"d": 1.56
+}
+],
+"notdrill": [
+{
+"f": "notdrill1",
+"who": "bell",
+"t": "No. This is not a drill.",
+"d": 1.68
+}
+],
+"scramble": [
+{
+"f": "scramble1",
+"who": "ines",
+"t": "All Larks, this is not a drill. Ships closing fast. Protect the Marigold.",
+"d": 3.67
+}
+],
+"seen": [
+{
+"f": "seen1",
+"who": "harker",
+"t": "I see them. They look like something that grew. Weapons free, Four.",
+"d": 2.76
+}
+],
+"rake": [
+{
+"f": "rake1",
+"who": "ines",
+"t": "There is a big one behind them, and it's heading straight for the ship.",
+"d": 2.75
+}
+],
+"takebig": [
+{
+"f": "takebig1",
+"who": "harker",
+"t": "Leave the little ones to me. You take the big one, Four.",
+"d": 2.38
+}
+],
+"latched": [
+{
+"f": "latched1",
+"who": "ines",
+"t": "It's got hold of the hull! Get it off us!",
+"d": 1.79
+},
+{
+"f": "latched2",
+"who": "ines",
+"t": "It's cutting into the hull. Shoot it, quickly!",
+"d": 1.92
+}
+],
+"notrock": [
+{
+"f": "notrock1",
+"who": "bell",
+"t": "Correction. That is not a rock.",
+"d": 1.75
+}
+],
+"opening": [
+{
+"f": "opening1",
+"who": "ines",
+"t": "Larks, the rock is opening! They are right behind our engines!",
+"d": 2.69
+}
+],
+"hollow": [
+{
+"f": "hollow1",
+"who": "harker",
+"t": "It's hollow. The whole thing is hollow, and they were inside it.",
+"d": 2.49
+}
+],
+"harkhit": [
+{
+"f": "harkhit1",
+"who": "harker",
+"t": "I'm hit. My guns are gone. I'll draw the little ones off. The big ones are yours, Four.",
+"d": 4.04
+}
+],
+"engines": [
+{
+"f": "engines1",
+"who": "ines",
+"t": "They're going for the engines. Get them off us!",
+"d": 1.98
+},
+{
+"f": "engines2",
+"who": "ines",
+"t": "Four, the engines! They're cutting into the engines!",
+"d": 2.18
+}
+],
+"lastbig": [
+{
+"f": "lastbig1",
+"who": "ines",
+"t": "One big one left. Finish it, Four.",
+"d": 1.77
+}
+],
+"mopup": [
+{
+"f": "mopup1",
+"who": "ines",
+"t": "The big ones are gone. Clear up the rest, Larks.",
+"d": 2.29
+}
+],
+"sky": [
+{
+"f": "sky1",
+"who": "ines",
+"t": "The sky is clear. Come on home, Larks.",
+"d": 1.97
+}
+],
+"follow": [
+{
+"f": "follow1",
+"who": "harker",
+"t": "Well flown, Four. Follow the squares in, and mind the paint.",
+"d": 2.74
+}
+],
+"guide": [
+{
+"f": "guide1",
+"who": "bell",
+"t": "Landing guidance is on. Follow the squares.",
+"d": 2.53
+},
+{
+"f": "guide2",
+"who": "bell",
+"t": "Guidance on. Follow the squares to the hangar.",
+"d": 2.36
+}
+],
+"around": [
+{
+"f": "around1",
+"who": "bell",
+"t": "You have missed the approach. Go around and try again.",
+"d": 2.65
+},
+{
+"f": "around2",
+"who": "bell",
+"t": "Approach missed. The squares are ready again.",
+"d": 2.38
+}
+],
+"down": [
+{
+"f": "down1",
+"who": "ines",
+"t": "Welcome home, Lark Four. Well done.",
+"d": 1.93
+},
+{
+"f": "down2",
+"who": "ines",
+"t": "That's Lark Four safely on deck. Lovely work.",
+"d": 2.68
+}
+],
+"end1": [
+{
+"f": "end11",
+"who": "ines",
+"t": "Four thousand people slept through the whole thing. I think we'll let them.",
+"d": 3.48
+}
+],
+"end2": [
+{
+"f": "end21",
+"who": "bell",
+"t": "I have updated my definition of a rock.",
+"d": 2.35
+}
+],
+"end3": [
+{
+"f": "end31",
+"who": "ines",
+"t": "One odd thing. They took metal, and never touched the cabins. I want to know why.",
+"d": 3.89
+}
+],
+"end4": [
+{
+"f": "end41",
+"who": "harker",
+"t": "First flight, and you broke my favourite rock. Breakfast is on me, Four.",
+"d": 3.72
+}
+],
+"killyou": [
+{
+"f": "killyou1",
+"who": "harker",
+"t": "Good kill, Four.",
+"d": 0.91
+},
+{
+"f": "killyou2",
+"who": "harker",
+"t": "That's one less to worry about.",
+"d": 1.18
+},
+{
+"f": "killyou3",
+"who": "harker",
+"t": "Nice shooting. On to the next one.",
+"d": 1.38
+},
+{
+"f": "killyou4",
+"who": "harker",
+"t": "You got him. Keep moving, Four.",
+"d": 1.28
+}
+],
+"killhark": [
+{
+"f": "killhark1",
+"who": "harker",
+"t": "That one was mine. Keep count, Four.",
+"d": 1.58
+},
+{
+"f": "killhark2",
+"who": "harker",
+"t": "One down over here.",
+"d": 1.06
+},
+{
+"f": "killhark3",
+"who": "harker",
+"t": "Got another one. Keep moving.",
+"d": 1.29
+}
+],
+"behind": [
+{
+"f": "behind1",
+"who": "harker",
+"t": "Behind you, Four! Break left!",
+"d": 1.23
+},
+{
+"f": "behind2",
+"who": "harker",
+"t": "There's one on your tail, Four. Turn away!",
+"d": 1.6
+},
+{
+"f": "behind3",
+"who": "harker",
+"t": "Look behind you, Four! Get out of there!",
+"d": 1.47
+}
+],
+"half": [
+{
+"f": "half1",
+"who": "bell",
+"t": "Your hull is at half strength.",
+"d": 1.74
+},
+{
+"f": "half2",
+"who": "bell",
+"t": "Hull damage. You are down to half.",
+"d": 1.95
+}
+],
+"critical": [
+{
+"f": "critical1",
+"who": "bell",
+"t": "Warning. Your hull is critical.",
+"d": 1.76
+},
+{
+"f": "critical2",
+"who": "bell",
+"t": "Hull is critical. Land for repairs.",
+"d": 2.17
+}
+],
+"shiphit": [
+{
+"f": "shiphit1",
+"who": "ines",
+"t": "They're hitting the ship. Get them off us!",
+"d": 1.67
+},
+{
+"f": "shiphit2",
+"who": "ines",
+"t": "We're taking damage here, Larks.",
+"d": 1.56
+},
+{
+"f": "shiphit3",
+"who": "ines",
+"t": "The ship is being hit. We need you back here.",
+"d": 1.96
+}
+],
+"ship75": [
+{
+"f": "ship751",
+"who": "bell",
+"t": "Marigold hull at seventy-five percent.",
+"d": 2.4
+}
+],
+"ship50": [
+{
+"f": "ship501",
+"who": "bell",
+"t": "Marigold hull at fifty percent.",
+"d": 2.12
+}
+],
+"ship25": [
+{
+"f": "ship251",
+"who": "bell",
+"t": "Warning. Marigold hull at twenty-five percent.",
+"d": 2.55
+}
+],
+"ship10": [
+{
+"f": "ship101",
+"who": "bell",
+"t": "Warning. Marigold hull at ten percent. Brace.",
+"d": 2.61
+}
+],
+"praise": [
+{
+"f": "praise1",
+"who": "ines",
+"t": "You're doing well, Four. Keep at it.",
+"d": 1.65
+},
+{
+"f": "praise2",
+"who": "ines",
+"t": "Good flying, Four. We can see you from here.",
+"d": 2.0
+}
+],
+"rakehit": [
+{
+"f": "rakehit1",
+"who": "harker",
+"t": "That's hurting it. Keep hitting it, Four.",
+"d": 1.59
+},
+{
+"f": "rakehit2",
+"who": "harker",
+"t": "It doesn't like that. Give it some more.",
+"d": 1.54
+}
+],
+"rakedown": [
+{
+"f": "rakedown1",
+"who": "harker",
+"t": "The big one's down! Lovely work, Four.",
+"d": 1.69
+},
+{
+"f": "rakedown2",
+"who": "harker",
+"t": "That's the big one finished. Beautiful.",
+"d": 1.65
+}
+],
+"mine": [
+{
+"f": "mine1",
+"who": "harker",
+"t": "That's me you're shooting at, Four.",
+"d": 1.18
+},
+{
+"f": "mine2",
+"who": "harker",
+"t": "Wrong target, Four. I'm on your side.",
+"d": 1.48
+}
+],
+"far": [
+{
+"f": "far1",
+"who": "ines",
+"t": "You're drifting too far out, Four. Turn back.",
+"d": 2.17
+},
+{
+"f": "far2",
+"who": "ines",
+"t": "Lark Four, come back towards the ship.",
+"d": 1.79
+}
+],
+"bump": [
+{
+"f": "bump1",
+"who": "bell",
+"t": "Collision warning. Pull away.",
+"d": 1.83
+},
+{
+"f": "bump2",
+"who": "bell",
+"t": "Too close. Pull away now.",
+"d": 1.65
+}
+],
+"eject": [
+{
+"f": "eject1",
+"who": "bell",
+"t": "Ejecting now. Please wait for rescue.",
+"d": 2.15
+},
+{
+"f": "eject2",
+"who": "bell",
+"t": "Ejecting now. Rescue has been called.",
+"d": 2.18
+}
+],
+"pod": [
+{
+"f": "pod1",
+"who": "ines",
+"t": "Lark Four is down. I see a pod. Rescue is on the way.",
+"d": 2.88
+},
+{
+"f": "pod2",
+"who": "ines",
+"t": "Lark Four has ejected. Rescue, go and get our pilot.",
+"d": 3.13
+}
+],
+"rescued": [
+{
+"f": "rescued1",
+"who": "ines",
+"t": "Rescue has the pod. Get that pilot another fighter.",
+"d": 2.92
+}
+],
+"again": [
+{
+"f": "again1",
+"who": "ines",
+"t": "New fighter, same tunnel. Go and finish it, Four.",
+"d": 2.57
+},
+{
+"f": "again2",
+"who": "ines",
+"t": "You're all right, Four. Off you go again.",
+"d": 1.84
+}
+],
+"lost1": [
+{
+"f": "lost11",
+"who": "bell",
+"t": "Hull failure. Main engines are down.",
+"d": 2.11
+}
+],
+"lost2": [
+{
+"f": "lost21",
+"who": "ines",
+"t": "That's all she can take! Larks, fall back. Cover the ship!",
+"d": 2.59
+}
+],
+"repaired": [
+{
+"f": "repaired1",
+"who": "bell",
+"t": "Repairs complete. You are clear to launch.",
+"d": 2.26
+}
+],
+"chief": [
+{
+"f": "chief1",
+"who": "vask",
+"t": "There you are, Four. I've been up all night with her, and she's perfect. Keep her that way.",
+"d": 4.78
+}
+],
+"to_nice": [
+{
+"f": "to_nice1",
+"who": "vask",
+"t": "Careful. Say nice things about her, and I might start to like you.",
+"d": 3.59
+}
+],
+"to_ask": [
+{
+"f": "to_ask1",
+"who": "vask",
+"t": "Easy. Guns and lance run off the engine, so they charge themselves. Fire too long and they get tired. Ease off, and back they come.",
+"d": 8.17
+}
+],
+"to_cheek": [
+{
+"f": "to_cheek1",
+"who": "vask",
+"t": "Bring her back bent, and you'll be holding the torch while I fix her. All night.",
+"d": 3.94
+}
+],
+"nerves": [
+{
+"f": "nerves1",
+"who": "harker",
+"t": "Morning, Four. First flight with the wing. How are the nerves?",
+"d": 2.66
+}
+],
+"to_none": [
+{
+"f": "to_none1",
+"who": "harker",
+"t": "That's what I said, my first time. Then I was sick in my helmet.",
+"d": 3.11
+}
+],
+"to_scared": [
+{
+"f": "to_scared1",
+"who": "harker",
+"t": "Good. Nervous pilots look behind them. Stay close, and you'll be fine.",
+"d": 3.56
+}
+],
+"to_race": [
+{
+"f": "to_race1",
+"who": "harker",
+"t": "Oh, I like you already. You'll lose, but I like you.",
+"d": 2.23
+}
+],
+"comeon": [
+{
+"f": "comeon1",
+"who": "harker",
+"t": "Come on, then. The tunnel's waiting.",
+"d": 1.41
+}
+],
+"then_none": [
+{
+"f": "then_none1",
+"who": "harker",
+"t": "No nerves, you said. I nearly believed you.",
+"d": 2.0
+}
+],
+"then_scared": [
+{
+"f": "then_scared1",
+"who": "harker",
+"t": "Told you you'd be fine, Four.",
+"d": 1.16
+}
+],
+"then_race": [
+{
+"f": "then_race1",
+"who": "harker",
+"t": "For the record, Four, I let you win that race.",
+"d": 2.08
+}
+],
+"seeker": [
+{
+"f": "seeker1",
+"who": "bell",
+"t": "Seeker incoming. Use flares.",
+"d": 1.95
+},
+{
+"f": "seeker2",
+"who": "bell",
+"t": "It has fired a seeker at you. Use flares now.",
+"d": 2.6
+},
+{
+"f": "seeker3",
+"who": "bell",
+"t": "Warning. Seeker behind you. Use flares.",
+"d": 2.27
+}
+],
+"low": [
+{
+"f": "low1",
+"who": "bell",
+"t": "Gun charge is low. Ease off, and it will build back up.",
+"d": 2.98
+},
+{
+"f": "low2",
+"who": "bell",
+"t": "Guns are running low. Give them a moment to charge.",
+"d": 2.74
+}
+],
+"notready": [
+{
+"f": "notready1",
+"who": "bell",
+"t": "The lance is still charging.",
+"d": 1.71
+},
+{
+"f": "notready2",
+"who": "bell",
+"t": "Lance charging. Please wait.",
+"d": 1.72
+}
+],
+"sable_hello": [
+{
+"f": "sable_hello1",
+"who": "sable",
+"t": "Sable Okafor. I talk to my fighter. So far, she has always answered.",
+"d": 4.09
+}
+],
+"sable_nice": [
+{
+"f": "sable_nice1",
+"who": "sable",
+"t": "Hello, beautiful. Not you, Chief.",
+"d": 1.77
+}
+],
+"sable_ask": [
+{
+"f": "sable_ask1",
+"who": "sable",
+"t": "Is there anything she wants me to know?",
+"d": 1.68
+}
+],
+"sable_cheek": [
+{
+"f": "sable_cheek1",
+"who": "sable",
+"t": "If I scratch her, I'll say sorry to her first.",
+"d": 2.44
+}
+],
+"sable_none": [
+{
+"f": "sable_none1",
+"who": "sable",
+"t": "None at all. I had tea.",
+"d": 1.39
+}
+],
+"sable_scared": [
+{
+"f": "sable_scared1",
+"who": "sable",
+"t": "Plenty. I'm just quiet about it.",
+"d": 1.7
+}
+],
+"sable_race": [
+{
+"f": "sable_race1",
+"who": "sable",
+"t": "Calm enough to beat you to the first marker.",
+"d": 1.97
+}
+],
+"sable_ready": [
+{
+"f": "sable_ready1",
+"who": "sable",
+"t": "Lark Four, ready. Let's go, girl.",
+"d": 1.81
+}
+],
+"sable_onit": [
+{
+"f": "sable_onit1",
+"who": "sable",
+"t": "I have the big one.",
+"d": 1.03
+}
+],
+"sable_big": [
+{
+"f": "sable_big1",
+"who": "sable",
+"t": "That's the big one done. Thank you, girl.",
+"d": 2.19
+}
+],
+"sable_hollow": [
+{
+"f": "sable_hollow1",
+"who": "sable",
+"t": "So it was watching us. All this time.",
+"d": 1.91
+}
+],
+"sable_home": [
+{
+"f": "sable_home1",
+"who": "sable",
+"t": "Coming home. Slowly, and in one piece.",
+"d": 2.33
+}
+],
+"sable_food": [
+{
+"f": "sable_food1",
+"who": "sable",
+"t": "Tea first. Then breakfast.",
+"d": 1.65
+}
+],
+"jonah_hello": [
+{
+"f": "jonah_hello1",
+"who": "jonah",
+"t": "Jonah Vale. I know one good joke, and I'm saving it for the landing.",
+"d": 3.27
+}
+],
+"jonah_nice": [
+{
+"f": "jonah_nice1",
+"who": "jonah",
+"t": "She's gorgeous, Chief. Does she have a sister?",
+"d": 1.89
+}
+],
+"jonah_ask": [
+{
+"f": "jonah_ask1",
+"who": "jonah",
+"t": "Which button is the coffee? And after that, all the others.",
+"d": 2.68
+}
+],
+"jonah_cheek": [
+{
+"f": "jonah_cheek1",
+"who": "jonah",
+"t": "Don't worry, Chief. I only break rules.",
+"d": 1.68
+}
+],
+"jonah_none": [
+{
+"f": "jonah_none1",
+"who": "jonah",
+"t": "Nerves? No. My knees always look like this.",
+"d": 1.98
+}
+],
+"jonah_scared": [
+{
+"f": "jonah_scared1",
+"who": "jonah",
+"t": "I'd tell you a joke, but my mouth has gone dry.",
+"d": 2.08
+}
+],
+"jonah_race": [
+{
+"f": "jonah_race1",
+"who": "jonah",
+"t": "Beat you to the first marker. Loser tells the jokes.",
+"d": 2.67
+}
+],
+"jonah_ready": [
+{
+"f": "jonah_ready1",
+"who": "jonah",
+"t": "Lark Four, ready. Nobody touch my coffee.",
+"d": 2.12
+}
+],
+"jonah_onit": [
+{
+"f": "jonah_onit1",
+"who": "jonah",
+"t": "One big ugly one, coming up.",
+"d": 1.56
+}
+],
+"jonah_big": [
+{
+"f": "jonah_big1",
+"who": "jonah",
+"t": "Got it! And it didn't even laugh.",
+"d": 1.47
+}
+],
+"jonah_hollow": [
+{
+"f": "jonah_hollow1",
+"who": "jonah",
+"t": "A rock full of trouble. That's a new one.",
+"d": 1.89
+}
+],
+"jonah_home": [
+{
+"f": "jonah_home1",
+"who": "jonah",
+"t": "On my way. Keep the kettle on.",
+"d": 1.43
+}
+],
+"jonah_food": [
+{
+"f": "jonah_food1",
+"who": "jonah",
+"t": "Best offer I've had all day. I'll bring the jokes.",
+"d": 2.15
+}
+],
+"mirae_hello": [
+{
+"f": "mirae_hello1",
+"who": "mirae",
+"t": "Mirae Solheim. It's not a race. But if it was, I'd be winning.",
+"d": 3.33
+}
+],
+"mirae_nice": [
+{
+"f": "mirae_nice1",
+"who": "mirae",
+"t": "She looks fast. That's the best compliment I've got.",
+"d": 2.67
+}
+],
+"mirae_ask": [
+{
+"f": "mirae_ask1",
+"who": "mirae",
+"t": "Just tell me what happens when I push her.",
+"d": 1.89
+}
+],
+"mirae_cheek": [
+{
+"f": "mirae_cheek1",
+"who": "mirae",
+"t": "If she bends, you didn't build her right.",
+"d": 1.97
+}
+],
+"mirae_none": [
+{
+"f": "mirae_none1",
+"who": "mirae",
+"t": "No nerves. Can we launch now?",
+"d": 1.64
+}
+],
+"mirae_scared": [
+{
+"f": "mirae_scared1",
+"who": "mirae",
+"t": "A few. I fly faster when I'm scared.",
+"d": 2.08
+}
+],
+"mirae_race": [
+{
+"f": "mirae_race1",
+"who": "mirae",
+"t": "First marker. You and me. Go.",
+"d": 1.74
+}
+],
+"mirae_ready": [
+{
+"f": "mirae_ready1",
+"who": "mirae",
+"t": "Lark Four, ready. I've been ready for an hour.",
+"d": 2.11
+}
+],
+"mirae_onit": [
+{
+"f": "mirae_onit1",
+"who": "mirae",
+"t": "That one's mine. Don't wait up.",
+"d": 1.49
+}
+],
+"mirae_big": [
+{
+"f": "mirae_big1",
+"who": "mirae",
+"t": "Down it goes! Who's next?",
+"d": 1.41
+}
+],
+"mirae_hollow": [
+{
+"f": "mirae_hollow1",
+"who": "mirae",
+"t": "Good. I was getting bored.",
+"d": 1.36
+}
+],
+"mirae_home": [
+{
+"f": "mirae_home1",
+"who": "mirae",
+"t": "Heading in. And yes, I'm landing first.",
+"d": 2.07
+}
+],
+"mirae_food": [
+{
+"f": "mirae_food1",
+"who": "mirae",
+"t": "Only if I get there before you.",
+"d": 1.32
+}
+],
+"arun_hello": [
+{
+"f": "arun_hello1",
+"who": "arun",
+"t": "Arun Marlowe. I've read the manual. I've also corrected it.",
+"d": 3.58
+}
+],
+"arun_nice": [
+{
+"f": "arun_nice1",
+"who": "arun",
+"t": "She's immaculate, Chief. I checked.",
+"d": 2.01
+}
+],
+"arun_ask": [
+{
+"f": "arun_ask1",
+"who": "arun",
+"t": "I have three questions. Let's start with the guns.",
+"d": 2.93
+}
+],
+"arun_cheek": [
+{
+"f": "arun_cheek1",
+"who": "arun",
+"t": "Bent wings are covered on page ninety, Chief.",
+"d": 3.03
+}
+],
+"arun_none": [
+{
+"f": "arun_none1",
+"who": "arun",
+"t": "My pulse is seventy two. So, no.",
+"d": 2.42
+}
+],
+"arun_scared": [
+{
+"f": "arun_scared1",
+"who": "arun",
+"t": "Yes. It's a perfectly sensible response.",
+"d": 2.42
+}
+],
+"arun_race": [
+{
+"f": "arun_race1",
+"who": "arun",
+"t": "I've worked out the quickest line to the first marker. Want to see it?",
+"d": 3.72
+}
+],
+"arun_ready": [
+{
+"f": "arun_ready1",
+"who": "arun",
+"t": "Lark Four, ready. All lights green.",
+"d": 2.34
+}
+],
+"arun_onit": [
+{
+"f": "arun_onit1",
+"who": "arun",
+"t": "Understood. Taking the large one.",
+"d": 2.16
+}
+],
+"arun_big": [
+{
+"f": "arun_big1",
+"who": "arun",
+"t": "Large target down. That was very satisfying.",
+"d": 2.95
+}
+],
+"arun_hollow": [
+{
+"f": "arun_hollow1",
+"who": "arun",
+"t": "The manual did not mention this.",
+"d": 2.05
+}
+],
+"arun_home": [
+{
+"f": "arun_home1",
+"who": "arun",
+"t": "Returning to base. On course, and on time.",
+"d": 2.81
+}
+],
+"arun_food": [
+{
+"f": "arun_food1",
+"who": "arun",
+"t": "Accepted. I like my eggs at exactly four minutes.",
+"d": 3.26
+}
+],
+"limp": [
+{
+"f": "limp1",
+"who": "ines",
+"t": "She's holding together. Only just. We patch what we can, and we limp on.",
+"d": 3.87
+}
+],
+"m2b1": [
+{
+"f": "m2b11",
+"who": "ines",
+"t": "Morning, Larks. This is the belt. A river of broken rock, and it runs right across our road.",
+"d": 4.89
+}
+],
+"m2b2": [
+{
+"f": "m2b21",
+"who": "ines",
+"t": "Going round would cost us sixty days. So we go through, dead slow, and the two of you go first.",
+"d": 4.89
+}
+],
+"m2b3": [
+{
+"f": "m2b31",
+"who": "ines",
+"t": "Anything inside the gold lane is going to hit us. Break it up before it gets here.",
+"d": 3.99
+}
+],
+"m2b4": [
+{
+"f": "m2b41",
+"who": "ines",
+"t": "Look for the purple ones. That's frozen fuel. Shoot one, and it takes its neighbours with it.",
+"d": 4.36
+}
+],
+"m2b5": [
+{
+"f": "m2b51",
+"who": "bell",
+"t": "I have counted the rocks. There are four million. I have not checked them twice.",
+"d": 3.5
+}
+],
+"m2b6": [
+{
+"f": "m2b61",
+"who": "harker",
+"t": "Shoot the purple ones from a long way off, Four. I like my eyebrows.",
+"d": 3.52
+}
+],
+"m2chief": [
+{
+"f": "m2chief1",
+"who": "vask",
+"t": "New paint, Four. Nine hours, that took me. And now you want to fly it through a gravel storm.",
+"d": 5.56
+}
+],
+"to_m2sorry": [
+{
+"f": "to_m2sorry1",
+"who": "vask",
+"t": "Don't be sorry. Be quick. Paint, I can fix.",
+"d": 2.8
+}
+],
+"to_m2tip": [
+{
+"f": "to_m2tip1",
+"who": "vask",
+"t": "Stay off the big ones, and run from the purple ones. The rest, she'll shrug off.",
+"d": 4.62
+}
+],
+"to_m2joke": [
+{
+"f": "to_m2joke1",
+"who": "vask",
+"t": "Very funny. One scratch, and you're sanding her down yourself.",
+"d": 3.55
+}
+],
+"m2hark": [
+{
+"f": "m2hark1",
+"who": "harker",
+"t": "So, Four. You've had time to think. What did you make of those things that hit us?",
+"d": 3.8
+}
+],
+"to_m2fight": [
+{
+"f": "to_m2fight1",
+"who": "harker",
+"t": "Simple. I like simple. Let's hope it stays that way.",
+"d": 2.53
+}
+],
+"to_m2wonder": [
+{
+"f": "to_m2wonder1",
+"who": "harker",
+"t": "Ines says the same. They took metal, and left the people. I can't work it out either.",
+"d": 4.24
+}
+],
+"to_m2food": [
+{
+"f": "to_m2food1",
+"who": "harker",
+"t": "Ha! Best answer I've had all week.",
+"d": 1.49
+}
+],
+"m2go": [
+{
+"f": "m2go1",
+"who": "harker",
+"t": "Right. Rocks first, big questions later. Let's go.",
+"d": 2.48
+}
+],
+"then_m2fight": [
+{
+"f": "then_m2fight1",
+"who": "harker",
+"t": "Still think it's simple, Four? I'm not so sure now.",
+"d": 2.38
+}
+],
+"then_m2wonder": [
+{
+"f": "then_m2wonder1",
+"who": "harker",
+"t": "You said you wanted to know more about them. Well, now we know they build things.",
+"d": 3.77
+}
+],
+"then_m2food": [
+{
+"f": "then_m2food1",
+"who": "harker",
+"t": "I saved you a breakfast, Four. It has grit in it. Everything has grit in it.",
+"d": 3.6
+}
+],
+"m2alarm": [
+{
+"f": "m2alarm1",
+"who": "bell",
+"t": "Alert. Alert. Rocks in the lane. Launch fighters.",
+"d": 2.67
+}
+],
+"m2out": [
+{
+"f": "m2out1",
+"who": "harker",
+"t": "There's the belt. Pretty, isn't it? Let's go and break some of it.",
+"d": 2.76
+}
+],
+"m2lane": [
+{
+"f": "m2lane1",
+"who": "ines",
+"t": "Rocks in the lane, Larks, and we can't steer round them. Break them up before they reach the bow.",
+"d": 4.43
+}
+],
+"m2purple": [
+{
+"f": "m2purple1",
+"who": "harker",
+"t": "Purple one ahead, with friends. Stay well back, and light it up.",
+"d": 2.92
+}
+],
+"m2lanedone": [
+{
+"f": "m2lanedone1",
+"who": "ines",
+"t": "The lane is clear. Lovely work. Bell, what's next?",
+"d": 2.46
+}
+],
+"m2anvil": [
+{
+"f": "m2anvil1",
+"who": "bell",
+"t": "One more rock. It is six hundred metres across. I have named it the Anvil.",
+"d": 3.92
+}
+],
+"m2charge": [
+{
+"f": "m2charge1",
+"who": "ines",
+"t": "Guns won't touch that. Fly in close, and drop a charge at each marker. Four of them.",
+"d": 4.2
+}
+],
+"m2planted": [
+{
+"f": "m2planted1",
+"who": "harker",
+"t": "That's one. Stay low, and keep turning.",
+"d": 1.74
+},
+{
+"f": "m2planted2",
+"who": "harker",
+"t": "Two down. You're halfway round.",
+"d": 1.33
+},
+{
+"f": "m2planted3",
+"who": "harker",
+"t": "Three. One more, on the far side.",
+"d": 1.42
+}
+],
+"m2clear": [
+{
+"f": "m2clear1",
+"who": "ines",
+"t": "That's all four! Get away from it, Four! Boost!",
+"d": 2.02
+}
+],
+"m2count": [
+{
+"f": "m2count1",
+"who": "bell",
+"t": "Five. Four. Three. Two. One.",
+"d": 1.64
+}
+],
+"m2bang": [
+{
+"f": "m2bang1",
+"who": "harker",
+"t": "Oh, that was beautiful.",
+"d": 0.94
+}
+],
+"m2turn": [
+{
+"f": "m2turn1",
+"who": "bell",
+"t": "Ines. Some of those rocks have just changed course.",
+"d": 2.52
+}
+],
+"m2dont": [
+{
+"f": "m2dont1",
+"who": "ines",
+"t": "Rocks don't change course, Bell.",
+"d": 1.68
+}
+],
+"m2correct": [
+{
+"f": "m2correct1",
+"who": "bell",
+"t": "I agree. I think something is pushing them.",
+"d": 2.23
+}
+],
+"m2drover": [
+{
+"f": "m2drover1",
+"who": "harker",
+"t": "I see it! There's something alive behind that rock, and it's steering it at the ship. Call it a Drover.",
+"d": 4.27
+}
+],
+"m2behind": [
+{
+"f": "m2behind1",
+"who": "harker",
+"t": "Shots bounce off the front. Get round behind it, Four, and hit the bright part.",
+"d": 3.73
+}
+],
+"m2ping": [
+{
+"f": "m2ping1",
+"who": "harker",
+"t": "You're hitting the rock, Four. Go round the back.",
+"d": 1.73
+},
+{
+"f": "m2ping2",
+"who": "harker",
+"t": "That's just stone. The Drover's behind it, Four.",
+"d": 2.08
+}
+],
+"m2free": [
+{
+"f": "m2free1",
+"who": "ines",
+"t": "It's let go! That rock is rolling clear.",
+"d": 1.89
+},
+{
+"f": "m2free2",
+"who": "ines",
+"t": "That's another one loose. Keep going, Four.",
+"d": 2.14
+}
+],
+"m2rockhit": [
+{
+"f": "m2rockhit1",
+"who": "ines",
+"t": "We've been hit! Keep that lane clear, Larks!",
+"d": 1.87
+},
+{
+"f": "m2rockhit2",
+"who": "ines",
+"t": "Rock on the hull! We can't take many of those!",
+"d": 2.03
+}
+],
+"m2more": [
+{
+"f": "m2more1",
+"who": "ines",
+"t": "There are more of them, Four. Coming in from both sides.",
+"d": 2.22
+}
+],
+"m2wheel": [
+{
+"f": "m2wheel1",
+"who": "bell",
+"t": "Large object ahead. It is a wheel. It is over a kilometre across.",
+"d": 3.83
+}
+],
+"m2wheel2": [
+{
+"f": "m2wheel21",
+"who": "ines",
+"t": "That's the Grindstone. It was nowhere near us this morning. They've rolled it into our road.",
+"d": 4.29
+}
+],
+"m2wheel3": [
+{
+"f": "m2wheel31",
+"who": "harker",
+"t": "Look at the red knots. That's what's holding it together. Burn them, and it falls apart.",
+"d": 4.0
+}
+],
+"m2inside": [
+{
+"f": "m2inside1",
+"who": "harker",
+"t": "The rest are inside the hole. You'll have to fly through it, Four.",
+"d": 2.83
+}
+],
+"m2knot": [
+{
+"f": "m2knot1",
+"who": "harker",
+"t": "That's one gone. It's starting to shake.",
+"d": 1.59
+},
+{
+"f": "m2knot2",
+"who": "harker",
+"t": "Another one. Keep burning them.",
+"d": 1.38
+},
+{
+"f": "m2knot3",
+"who": "harker",
+"t": "Good. It doesn't like that at all.",
+"d": 1.28
+}
+],
+"m2last": [
+{
+"f": "m2last1",
+"who": "ines",
+"t": "One knot left. We can't stop, Four, so please don't miss.",
+"d": 2.52
+}
+],
+"m2break": [
+{
+"f": "m2break1",
+"who": "ines",
+"t": "It's coming apart! Everybody out of there!",
+"d": 1.81
+}
+],
+"m2through": [
+{
+"f": "m2through1",
+"who": "ines",
+"t": "Look at that. We're going straight through the middle.",
+"d": 1.97
+}
+],
+"m2ahead": [
+{
+"f": "m2ahead1",
+"who": "bell",
+"t": "Engines ahead. Please do not touch anything.",
+"d": 2.53
+}
+],
+"m2home": [
+{
+"f": "m2home1",
+"who": "ines",
+"t": "The road is open. Come on home, Larks.",
+"d": 2.05
+}
+],
+"m2end1": [
+{
+"f": "m2end11",
+"who": "ines",
+"t": "Sixty days saved, and not one window broken. I could kiss the pair of you.",
+"d": 4.14
+}
+],
+"m2end2": [
+{
+"f": "m2end21",
+"who": "bell",
+"t": "I have counted the rocks again. There are now five million.",
+"d": 2.82
+}
+],
+"m2end3": [
+{
+"f": "m2end31",
+"who": "ines",
+"t": "One thing bothers me. That wheel was tied together with care. I think we just flew through somebody's front gate.",
+"d": 5.56
+}
+],
+"m2end4": [
+{
+"f": "m2end41",
+"who": "harker",
+"t": "Vask is down there looking at your paint, Four. I'd take the long way round.",
+"d": 3.71
+}
+],
+"m3b1": [
+{
+"f": "m3b11",
+"who": "ines",
+"t": "Morning, Larks. An easy one today. I mean it this time.",
+"d": 2.5
+}
+],
+"m3b2": [
+{
+"f": "m3b21",
+"who": "ines",
+"t": "We're low on water. This is Halfway House, an old fuel stop, and its tanks are still full.",
+"d": 4.81
+}
+],
+"m3b3": [
+{
+"f": "m3b31",
+"who": "ines",
+"t": "Three shuttles are loading there now. You and Harker will bring them home.",
+"d": 3.28
+}
+],
+"m3b4": [
+{
+"f": "m3b41",
+"who": "ines",
+"t": "Each one carries four people and a month of water. I'd like all of it back, please.",
+"d": 4.24
+}
+],
+"m3b5": [
+{
+"f": "m3b51",
+"who": "bell",
+"t": "Halfway House has been empty for thirty years. Somebody has left the lights on.",
+"d": 4.28
+}
+],
+"m3b6": [
+{
+"f": "m3b61",
+"who": "harker",
+"t": "I hate it when Bell says things like that.",
+"d": 1.71
+}
+],
+"m3chief": [
+{
+"f": "m3chief1",
+"who": "vask",
+"t": "I've done your paint again, Four. Look at it. Lovely. Now say goodbye to it.",
+"d": 4.14
+}
+],
+"to_m3promise": [
+{
+"f": "to_m3promise1",
+"who": "vask",
+"t": "I've heard promises before. I keep them in a drawer, with the broken bits.",
+"d": 4.43
+}
+],
+"to_m3who": [
+{
+"f": "to_m3who1",
+"who": "vask",
+"t": "Nobody good. There was a gang who made ships pay to use this road. Called themselves the Toll.",
+"d": 5.69
+}
+],
+"to_m3paint": [
+{
+"f": "to_m3paint1",
+"who": "vask",
+"t": "Over my dead body. Go on, get in.",
+"d": 2.23
+}
+],
+"m3hark": [
+{
+"f": "m3hark1",
+"who": "harker",
+"t": "If there's trouble today, it'll be people, Four. Not those things. People. Are you all right with that?",
+"d": 4.7
+}
+],
+"to_m3talk": [
+{
+"f": "to_m3talk1",
+"who": "harker",
+"t": "Good. So would I. Just keep a hand near the trigger.",
+"d": 2.11
+}
+],
+"to_m3shoot": [
+{
+"f": "to_m3shoot1",
+"who": "harker",
+"t": "Fair enough. Let them start it, and we'll finish it.",
+"d": 2.12
+}
+],
+"to_m3unsure": [
+{
+"f": "to_m3unsure1",
+"who": "harker",
+"t": "Me too. If you ever stop worrying about it, tell me, and I'll take you off the wing.",
+"d": 4.07
+}
+],
+"m3go": [
+{
+"f": "m3go1",
+"who": "harker",
+"t": "Come on, then. Let's go and fetch the shopping.",
+"d": 1.89
+}
+],
+"then_m3talk": [
+{
+"f": "then_m3talk1",
+"who": "harker",
+"t": "You wanted to talk to them, and in the end, we did. It just took a bit of shooting first.",
+"d": 4.14
+}
+],
+"then_m3shoot": [
+{
+"f": "then_m3shoot1",
+"who": "harker",
+"t": "They started it, we finished it. And nobody had to be buried. I call that a good day.",
+"d": 4.17
+}
+],
+"then_m3unsure": [
+{
+"f": "then_m3unsure1",
+"who": "harker",
+"t": "You did that the right way, Four. You stopped when they stopped.",
+"d": 2.62
+}
+],
+"m3alarm": [
+{
+"f": "m3alarm1",
+"who": "bell",
+"t": "Attention. Shuttles are loading. Launch fighters. This is an escort.",
+"d": 3.48
+}
+],
+"m3out": [
+{
+"f": "m3out1",
+"who": "harker",
+"t": "That's Halfway House, out to the right. Go and say hello, Four. I'm with you.",
+"d": 3.59
+}
+],
+"m3lights": [
+{
+"f": "m3lights1",
+"who": "bell",
+"t": "There are ships at the depot. They are not ours.",
+"d": 2.21
+}
+],
+"m3toll1": [
+{
+"f": "m3toll11",
+"who": "crowe",
+"t": "Good morning, Marigold. You're on my road. My name is Crowe, and there's a toll.",
+"d": 4.04
+}
+],
+"m3toll2": [
+{
+"f": "m3toll21",
+"who": "ines",
+"t": "This is Marigold Control. What sort of toll?",
+"d": 2.42
+}
+],
+"m3toll3": [
+{
+"f": "m3toll31",
+"who": "crowe",
+"t": "Half your water. Or all three of your shuttles. I'm not greedy. You choose.",
+"d": 3.89
+}
+],
+"m3stall": [
+{
+"f": "m3stall1",
+"who": "ines",
+"t": "I'll keep her talking. Larks, get a good look at each ship. Hold your nose on it, and do not shoot.",
+"d": 4.76
+}
+],
+"m3hold": [
+{
+"f": "m3hold1",
+"who": "harker",
+"t": "Fingers off the trigger, Four. Nice and friendly.",
+"d": 2.32
+}
+],
+"m3sjackal": [
+{
+"f": "m3sjackal1",
+"who": "bell",
+"t": "That is a Jackal. It has one stolen engine. It will dodge when you shoot.",
+"d": 3.88
+},
+{
+"f": "m3sjackal2",
+"who": "bell",
+"t": "Another Jackal. This one is mostly door.",
+"d": 2.33
+}
+],
+"m3shook": [
+{
+"f": "m3shook1",
+"who": "bell",
+"t": "That one is a tug. It has jaws. I believe it is for stealing shuttles.",
+"d": 3.61
+}
+],
+"m3sbail": [
+{
+"f": "m3sbail1",
+"who": "bell",
+"t": "The big one is called the Bailiff. Four guns, two engines, no manners.",
+"d": 3.63
+}
+],
+"m3wait": [
+{
+"f": "m3wait1",
+"who": "crowe",
+"t": "You're taking a long time to count water, Control.",
+"d": 2.62
+}
+],
+"m3early": [
+{
+"f": "m3early1",
+"who": "ines",
+"t": "Lark Four! I was still talking!",
+"d": 1.45
+}
+],
+"m3war": [
+{
+"f": "m3war1",
+"who": "crowe",
+"t": "What a pity. Take the shuttles.",
+"d": 1.86
+}
+],
+"m3run": [
+{
+"f": "m3run1",
+"who": "ines",
+"t": "Shuttles, go! Go now! Larks, stay with them!",
+"d": 1.86
+}
+],
+"m3fight": [
+{
+"f": "m3fight1",
+"who": "harker",
+"t": "They roll out of the way, Four. Wait for the roll, then shoot.",
+"d": 2.77
+}
+],
+"m3tug": [
+{
+"f": "m3tug1",
+"who": "ines",
+"t": "That tug is heading for the shuttles. Stop it, Four!",
+"d": 2.36
+}
+],
+"m3hook": [
+{
+"f": "m3hook1",
+"who": "ines",
+"t": "It's got hold of a shuttle! It's dragging it away! Shoot the tug, Four!",
+"d": 2.91
+},
+{
+"f": "m3hook2",
+"who": "ines",
+"t": "They've grabbed another one! Get that tug!",
+"d": 1.75
+}
+],
+"m3freed": [
+{
+"f": "m3freed1",
+"who": "ines",
+"t": "It's let go. The shuttle is back on course. Thank you, Four.",
+"d": 2.5
+},
+{
+"f": "m3freed2",
+"who": "ines",
+"t": "Shuttle's free. Keep them moving.",
+"d": 1.61
+}
+],
+"m3stolen": [
+{
+"f": "m3stolen1",
+"who": "ines",
+"t": "They've taken a shuttle. We've lost it.",
+"d": 1.59
+},
+{
+"f": "m3stolen2",
+"who": "ines",
+"t": "Another shuttle gone. Stay close to the rest, Four!",
+"d": 2.38
+}
+],
+"m3shot": [
+{
+"f": "m3shot1",
+"who": "ines",
+"t": "A shuttle is being hit! Get them off it!",
+"d": 1.86
+},
+{
+"f": "m3shot2",
+"who": "ines",
+"t": "They're shooting at the shuttles, Four!",
+"d": 1.46
+}
+],
+"m3mines": [
+{
+"f": "m3mines1",
+"who": "bell",
+"t": "Warning. Mines across the lane. The shuttles are stopping.",
+"d": 2.93
+}
+],
+"m3mines2": [
+{
+"f": "m3mines21",
+"who": "harker",
+"t": "Shoot them from far away. If you get close, they come after you.",
+"d": 3.08
+}
+],
+"m3minesdone": [
+{
+"f": "m3minesdone1",
+"who": "ines",
+"t": "The way is clear. Shuttles are moving again.",
+"d": 2.12
+}
+],
+"m3safe": [
+{
+"f": "m3safe1",
+"who": "ines",
+"t": "Shuttle's aboard, safe and sound.",
+"d": 1.65
+},
+{
+"f": "m3safe2",
+"who": "ines",
+"t": "Another one home. Lovely work.",
+"d": 1.7
+}
+],
+"m3count": [
+{
+"f": "m3count1",
+"who": "bell",
+"t": "A small point. That last shuttle left with four people on board. It now has nine.",
+"d": 4.37
+}
+],
+"m3count2": [
+{
+"f": "m3count21",
+"who": "ines",
+"t": "Nine? Shuttle, answer me. Shuttle, come in!",
+"d": 2.25
+}
+],
+"m3ram": [
+{
+"f": "m3ram1",
+"who": "harker",
+"t": "It's turning. There are raiders aboard, and it's heading straight for the bridge!",
+"d": 3.1
+}
+],
+"m3engines": [
+{
+"f": "m3engines1",
+"who": "ines",
+"t": "Our people are still in there! Shoot the engines, Four. Only the engines.",
+"d": 3.22
+}
+],
+"m3lance": [
+{
+"f": "m3lance1",
+"who": "bell",
+"t": "I have switched off your lance. Please use the guns.",
+"d": 2.64
+}
+],
+"m3careful": [
+{
+"f": "m3careful1",
+"who": "ines",
+"t": "Careful! That's the cabin!",
+"d": 1.24
+},
+{
+"f": "m3careful2",
+"who": "ines",
+"t": "Not the cabin, Four! The engines!",
+"d": 1.57
+}
+],
+"m3eng1": [
+{
+"f": "m3eng11",
+"who": "harker",
+"t": "One engine out. Now the other one.",
+"d": 1.62
+}
+],
+"m3stopped": [
+{
+"f": "m3stopped1",
+"who": "ines",
+"t": "It's stopped. It's stopped! Vask, take some people and go and meet them.",
+"d": 3.03
+}
+],
+"m3vask": [
+{
+"f": "m3vask1",
+"who": "vask",
+"t": "Five raiders, and one of me, with a very big wrench. They've decided to surrender.",
+"d": 4.87
+}
+],
+"m3crash": [
+{
+"f": "m3crash1",
+"who": "ines",
+"t": "It's gone straight into us! Fire teams to the bridge!",
+"d": 2.42
+}
+],
+"m3boss": [
+{
+"f": "m3boss1",
+"who": "crowe",
+"t": "That was my best boarding party. Now I'm annoyed.",
+"d": 2.95
+}
+],
+"m3boss2": [
+{
+"f": "m3boss21",
+"who": "harker",
+"t": "Here comes the Bailiff. Take its guns off, Four. All of them.",
+"d": 2.63
+}
+],
+"m3lanceon": [
+{
+"f": "m3lanceon1",
+"who": "bell",
+"t": "Your lance is back on.",
+"d": 1.51
+}
+],
+"m3gun": [
+{
+"f": "m3gun1",
+"who": "harker",
+"t": "That's one gun gone. Keep going.",
+"d": 1.63
+},
+{
+"f": "m3gun2",
+"who": "harker",
+"t": "Another gun down. Nice.",
+"d": 1.2
+},
+{
+"f": "m3gun3",
+"who": "harker",
+"t": "Three! One more, Four!",
+"d": 0.93
+}
+],
+"m3gunsout": [
+{
+"f": "m3gunsout1",
+"who": "ines",
+"t": "It's out of guns, and it's running. Stop those engines!",
+"d": 2.55
+}
+],
+"m3yield": [
+{
+"f": "m3yield1",
+"who": "crowe",
+"t": "All right! All right. Stop shooting. What do you want?",
+"d": 2.57
+}
+],
+"m3bill": [
+{
+"f": "m3bill1",
+"who": "ines",
+"t": "There's a toll, Crowe. You leave our road alone. And you say sorry to my shuttles.",
+"d": 3.9
+}
+],
+"m3pay": [
+{
+"f": "m3pay1",
+"who": "crowe",
+"t": "I think I like you, Control. I don't want to, but I do.",
+"d": 3.13
+}
+],
+"m3escape": [
+{
+"f": "m3escape1",
+"who": "crowe",
+"t": "Keep your water, then! You'll wish I'd taken it.",
+"d": 2.45
+}
+],
+"m3warn": [
+{
+"f": "m3warn1",
+"who": "crowe",
+"t": "One thing for free. The toll was never for us. We pay it to them, so they leave us alone. And now we can't.",
+"d": 5.89
+}
+],
+"m3come": [
+{
+"f": "m3come1",
+"who": "ines",
+"t": "All clear. Come home, Larks.",
+"d": 1.62
+}
+],
+"m3lostall": [
+{
+"f": "m3lostall1",
+"who": "ines",
+"t": "All three shuttles are gone. Come home, Four. Just come home.",
+"d": 3.09
+}
+],
+"m3end1": [
+{
+"f": "m3end11",
+"who": "ines",
+"t": "The water is aboard. Enough to reach Second Morning, and a bath each.",
+"d": 3.55
+}
+],
+"m3end1b": [
+{
+"f": "m3end1b1",
+"who": "ines",
+"t": "We got some of the water home. It'll be short showers from here to Second Morning.",
+"d": 4.1
+}
+],
+"m3end2": [
+{
+"f": "m3end21",
+"who": "bell",
+"t": "Crowe has sent us a bill for the Bailiff. I have sent one back.",
+"d": 3.32
+}
+],
+"m3end3": [
+{
+"f": "m3end31",
+"who": "ines",
+"t": "So the raiders pay those things in metal, and get left in peace. Which means they can be bargained with. I keep thinking about that.",
+"d": 6.59
+}
+],
+"m3end4": [
+{
+"f": "m3end41",
+"who": "harker",
+"t": "Good flying, Four. And look, the paint survived. Well. Most of it.",
+"d": 3.08
+}
+],
+"sable_m2sorry": [
+{
+"f": "sable_m2sorry1",
+"who": "sable",
+"t": "I'll tell her to keep her wings in.",
+"d": 1.62
+}
+],
+"sable_m2tip": [
+{
+"f": "sable_m2tip1",
+"who": "sable",
+"t": "Any advice for her, Chief? She's listening.",
+"d": 2.18
+}
+],
+"sable_m2joke": [
+{
+"f": "sable_m2joke1",
+"who": "sable",
+"t": "Don't worry. She's always wanted a tattoo.",
+"d": 2.16
+}
+],
+"sable_m2fight": [
+{
+"f": "sable_m2fight1",
+"who": "sable",
+"t": "They hit us. So we hit them harder.",
+"d": 1.75
+}
+],
+"sable_m2wonder": [
+{
+"f": "sable_m2wonder1",
+"who": "sable",
+"t": "I wonder what they want all that metal for.",
+"d": 1.92
+}
+],
+"sable_m2food": [
+{
+"f": "sable_m2food1",
+"who": "sable",
+"t": "I made tea. Then I made more tea.",
+"d": 1.95
+}
+],
+"sable_m2boom": [
+{
+"f": "sable_m2boom1",
+"who": "sable",
+"t": "Oh, she enjoyed that.",
+"d": 1.15
+}
+],
+"sable_m2planted": [
+{
+"f": "sable_m2planted1",
+"who": "sable",
+"t": "That's the last one. Time to go, girl.",
+"d": 1.96
+}
+],
+"sable_m2drov": [
+{
+"f": "sable_m2drov1",
+"who": "sable",
+"t": "You poor thing. Put the rock down.",
+"d": 1.73
+}
+],
+"sable_m2wheel": [
+{
+"f": "sable_m2wheel1",
+"who": "sable",
+"t": "Straight through the middle. Hold steady, girl.",
+"d": 2.27
+}
+],
+"sable_m2done": [
+{
+"f": "sable_m2done1",
+"who": "sable",
+"t": "There. Like threading a needle.",
+"d": 1.33
+}
+],
+"sable_m2eat": [
+{
+"f": "sable_m2eat1",
+"who": "sable",
+"t": "I'll say sorry to Vask. She won't.",
+"d": 1.87
+}
+],
+"sable_m3promise": [
+{
+"f": "sable_m3promise1",
+"who": "sable",
+"t": "I promise. And so does she.",
+"d": 1.57
+}
+],
+"sable_m3who": [
+{
+"f": "sable_m3who1",
+"who": "sable",
+"t": "Who would be out there, after thirty years?",
+"d": 2.04
+}
+],
+"sable_m3paint": [
+{
+"f": "sable_m3paint1",
+"who": "sable",
+"t": "She'd look good in blue, you know.",
+"d": 1.35
+}
+],
+"sable_m3talk": [
+{
+"f": "sable_m3talk1",
+"who": "sable",
+"t": "I'd rather talk to them.",
+"d": 1.11
+}
+],
+"sable_m3shoot": [
+{
+"f": "sable_m3shoot1",
+"who": "sable",
+"t": "If they shoot at my friends, I'm all right with it.",
+"d": 2.33
+}
+],
+"sable_m3unsure": [
+{
+"f": "sable_m3unsure1",
+"who": "sable",
+"t": "No. And I hope I never am.",
+"d": 1.53
+}
+],
+"sable_m3no": [
+{
+"f": "sable_m3no1",
+"who": "sable",
+"t": "The answer is no. I said it nicely.",
+"d": 2.04
+}
+],
+"sable_m3get": [
+{
+"f": "sable_m3get1",
+"who": "sable",
+"t": "Let go of that. It isn't yours.",
+"d": 1.69
+}
+],
+"sable_m3board": [
+{
+"f": "sable_m3board1",
+"who": "sable",
+"t": "Gently now, girl. Just the engines.",
+"d": 2.01
+}
+],
+"sable_m3done": [
+{
+"f": "sable_m3done1",
+"who": "sable",
+"t": "And that, Captain Crowe, is our toll.",
+"d": 1.83
+}
+],
+"sable_m3eat": [
+{
+"f": "sable_m3eat1",
+"who": "sable",
+"t": "A bath. A real one. With tea.",
+"d": 1.68
+}
+],
+"jonah_m2sorry": [
+{
+"f": "jonah_m2sorry1",
+"who": "jonah",
+"t": "It's only gravel, Chief. Very fast, very big gravel.",
+"d": 3.0
+}
+],
+"jonah_m2tip": [
+{
+"f": "jonah_m2tip1",
+"who": "jonah",
+"t": "Any tips? Apart from not hitting things?",
+"d": 1.78
+}
+],
+"jonah_m2joke": [
+{
+"f": "jonah_m2joke1",
+"who": "jonah",
+"t": "I was thinking go-faster stripes. The rocks can do them.",
+"d": 2.91
+}
+],
+"jonah_m2fight": [
+{
+"f": "jonah_m2fight1",
+"who": "jonah",
+"t": "They started it. I've got a list, and they're on it.",
+"d": 2.13
+}
+],
+"jonah_m2wonder": [
+{
+"f": "jonah_m2wonder1",
+"who": "jonah",
+"t": "They left all the people. Who robs a ship and leaves the jokes?",
+"d": 2.92
+}
+],
+"jonah_m2food": [
+{
+"f": "jonah_m2food1",
+"who": "jonah",
+"t": "Honestly? I've mostly thought about breakfast.",
+"d": 2.03
+}
+],
+"jonah_m2boom": [
+{
+"f": "jonah_m2boom1",
+"who": "jonah",
+"t": "I didn't touch it. It was like that when I got here.",
+"d": 2.29
+}
+],
+"jonah_m2planted": [
+{
+"f": "jonah_m2planted1",
+"who": "jonah",
+"t": "Four out of four. Running away now!",
+"d": 1.6
+}
+],
+"jonah_m2drov": [
+{
+"f": "jonah_m2drov1",
+"who": "jonah",
+"t": "It's a crab. A giant space crab, with a rock. Of course it is.",
+"d": 3.07
+}
+],
+"jonah_m2wheel": [
+{
+"f": "jonah_m2wheel1",
+"who": "jonah",
+"t": "A flying doughnut of death. Going in.",
+"d": 1.84
+}
+],
+"jonah_m2done": [
+{
+"f": "jonah_m2done1",
+"who": "jonah",
+"t": "And that's why you never play with your food.",
+"d": 1.8
+}
+],
+"jonah_m2eat": [
+{
+"f": "jonah_m2eat1",
+"who": "jonah",
+"t": "I'll tell Vask it was the other pilot. In the same seat.",
+"d": 2.54
+}
+],
+"jonah_m3promise": [
+{
+"f": "jonah_m3promise1",
+"who": "jonah",
+"t": "Not a scratch, Chief. I'll write it down and everything.",
+"d": 2.33
+}
+],
+"jonah_m3who": [
+{
+"f": "jonah_m3who1",
+"who": "jonah",
+"t": "Who leaves the lights on for thirty years? Think of the bill.",
+"d": 2.77
+}
+],
+"jonah_m3paint": [
+{
+"f": "jonah_m3paint1",
+"who": "jonah",
+"t": "Could I have flames down the side? Just small ones?",
+"d": 2.14
+}
+],
+"jonah_m3talk": [
+{
+"f": "jonah_m3talk1",
+"who": "jonah",
+"t": "I'd rather talk. I've got a lot of material.",
+"d": 1.95
+}
+],
+"jonah_m3shoot": [
+{
+"f": "jonah_m3shoot1",
+"who": "jonah",
+"t": "If they're rude, I can be rude back.",
+"d": 1.5
+}
+],
+"jonah_m3unsure": [
+{
+"f": "jonah_m3unsure1",
+"who": "jonah",
+"t": "Not really. I make jokes so nobody asks.",
+"d": 2.11
+}
+],
+"jonah_m3no": [
+{
+"f": "jonah_m3no1",
+"who": "jonah",
+"t": "Will you take a joke instead? No? Then no.",
+"d": 2.07
+}
+],
+"jonah_m3get": [
+{
+"f": "jonah_m3get1",
+"who": "jonah",
+"t": "Hey! Put that shuttle down!",
+"d": 1.27
+}
+],
+"jonah_m3board": [
+{
+"f": "jonah_m3board1",
+"who": "jonah",
+"t": "Just the engines. No pressure. Nobody talk to me.",
+"d": 2.43
+}
+],
+"jonah_m3done": [
+{
+"f": "jonah_m3done1",
+"who": "jonah",
+"t": "Keep the change, Crowe!",
+"d": 1.0
+}
+],
+"jonah_m3eat": [
+{
+"f": "jonah_m3eat1",
+"who": "jonah",
+"t": "I'm going to sit in that bath and tell it my best joke.",
+"d": 2.44
+}
+],
+"mirae_m2sorry": [
+{
+"f": "mirae_m2sorry1",
+"who": "mirae",
+"t": "If I go fast enough, the rocks will miss.",
+"d": 2.13
+}
+],
+"mirae_m2tip": [
+{
+"f": "mirae_m2tip1",
+"who": "mirae",
+"t": "How close can I get before something falls off?",
+"d": 1.95
+}
+],
+"mirae_m2joke": [
+{
+"f": "mirae_m2joke1",
+"who": "mirae",
+"t": "Scratches are how you know I was winning.",
+"d": 1.72
+}
+],
+"mirae_m2fight": [
+{
+"f": "mirae_m2fight1",
+"who": "mirae",
+"t": "Next time they won't get near the ship.",
+"d": 1.46
+}
+],
+"mirae_m2wonder": [
+{
+"f": "mirae_m2wonder1",
+"who": "mirae",
+"t": "They were quick, and they were careful. That's not an animal.",
+"d": 2.66
+}
+],
+"mirae_m2food": [
+{
+"f": "mirae_m2food1",
+"who": "mirae",
+"t": "I made that one turn too wide. I've fixed it.",
+"d": 2.34
+}
+],
+"mirae_m2boom": [
+{
+"f": "mirae_m2boom1",
+"who": "mirae",
+"t": "Again! Find me another one!",
+"d": 1.57
+}
+],
+"mirae_m2planted": [
+{
+"f": "mirae_m2planted1",
+"who": "mirae",
+"t": "Four charges. New record. Going!",
+"d": 1.95
+}
+],
+"mirae_m2drov": [
+{
+"f": "mirae_m2drov1",
+"who": "mirae",
+"t": "You can hide behind it. I'm still faster.",
+"d": 2.04
+}
+],
+"mirae_m2wheel": [
+{
+"f": "mirae_m2wheel1",
+"who": "mirae",
+"t": "Through the hole. Finally, something fun.",
+"d": 2.08
+}
+],
+"mirae_m2done": [
+{
+"f": "mirae_m2done1",
+"who": "mirae",
+"t": "Did anyone time that?",
+"d": 1.04
+}
+],
+"mirae_m2eat": [
+{
+"f": "mirae_m2eat1",
+"who": "mirae",
+"t": "I'll race you to the other door, Harker.",
+"d": 1.71
+}
+],
+"mirae_m3promise": [
+{
+"f": "mirae_m3promise1",
+"who": "mirae",
+"t": "I'll bring it back. Most of it.",
+"d": 1.49
+}
+],
+"mirae_m3who": [
+{
+"f": "mirae_m3who1",
+"who": "mirae",
+"t": "So who turned the lights on?",
+"d": 1.12
+}
+],
+"mirae_m3paint": [
+{
+"f": "mirae_m3paint1",
+"who": "mirae",
+"t": "Make it red. Red goes faster.",
+"d": 1.79
+}
+],
+"mirae_m3talk": [
+{
+"f": "mirae_m3talk1",
+"who": "mirae",
+"t": "Talk first. I can still win afterwards.",
+"d": 2.17
+}
+],
+"mirae_m3shoot": [
+{
+"f": "mirae_m3shoot1",
+"who": "mirae",
+"t": "They'd better be quick, then.",
+"d": 1.16
+}
+],
+"mirae_m3unsure": [
+{
+"f": "mirae_m3unsure1",
+"who": "mirae",
+"t": "I don't know. I've never had to slow down and think about it.",
+"d": 2.72
+}
+],
+"mirae_m3no": [
+{
+"f": "mirae_m3no1",
+"who": "mirae",
+"t": "No. And you can't catch us, either.",
+"d": 1.66
+}
+],
+"mirae_m3get": [
+{
+"f": "mirae_m3get1",
+"who": "mirae",
+"t": "That shuttle is mine. Drop it.",
+"d": 1.68
+}
+],
+"mirae_m3board": [
+{
+"f": "mirae_m3board1",
+"who": "mirae",
+"t": "Just the engines. Slow hands. I can do slow hands.",
+"d": 2.98
+}
+],
+"mirae_m3done": [
+{
+"f": "mirae_m3done1",
+"who": "mirae",
+"t": "You should have asked for a race, Crowe.",
+"d": 1.59
+}
+],
+"mirae_m3eat": [
+{
+"f": "mirae_m3eat1",
+"who": "mirae",
+"t": "First one to the bath wins.",
+"d": 1.3
+}
+],
+"arun_m2sorry": [
+{
+"f": "arun_m2sorry1",
+"who": "arun",
+"t": "I've filled in the damage form already, to save time.",
+"d": 3.42
+}
+],
+"arun_m2tip": [
+{
+"f": "arun_m2tip1",
+"who": "arun",
+"t": "What is the safe distance from burning fuel, exactly?",
+"d": 3.38
+}
+],
+"arun_m2joke": [
+{
+"f": "arun_m2joke1",
+"who": "arun",
+"t": "Gravel is an excellent way to polish a hull, Chief.",
+"d": 3.28
+}
+],
+"arun_m2fight": [
+{
+"f": "arun_m2fight1",
+"who": "arun",
+"t": "They attacked first. The rules are quite clear.",
+"d": 2.8
+}
+],
+"arun_m2wonder": [
+{
+"f": "arun_m2wonder1",
+"who": "arun",
+"t": "They took one kind of metal, and only from the outside. That is a pattern.",
+"d": 4.39
+}
+],
+"arun_m2food": [
+{
+"f": "arun_m2food1",
+"who": "arun",
+"t": "I've written nine pages of notes. Would you like them?",
+"d": 3.11
+}
+],
+"arun_m2boom": [
+{
+"f": "arun_m2boom1",
+"who": "arun",
+"t": "Chain reaction. Exactly as expected.",
+"d": 2.68
+}
+],
+"arun_m2planted": [
+{
+"f": "arun_m2planted1",
+"who": "arun",
+"t": "All four charges set. Leaving, promptly.",
+"d": 2.7
+}
+],
+"arun_m2drov": [
+{
+"f": "arun_m2drov1",
+"who": "arun",
+"t": "A living thing using a tool. That's remarkable. Also, a problem.",
+"d": 4.19
+}
+],
+"arun_m2wheel": [
+{
+"f": "arun_m2wheel1",
+"who": "arun",
+"t": "The hole is four hundred metres wide. I am twelve. That's plenty.",
+"d": 4.12
+}
+],
+"arun_m2done": [
+{
+"f": "arun_m2done1",
+"who": "arun",
+"t": "Four million and one rocks. I do like to be exact.",
+"d": 3.38
+}
+],
+"arun_m2eat": [
+{
+"f": "arun_m2eat1",
+"who": "arun",
+"t": "I have a form for the paint. Two copies.",
+"d": 2.45
+}
+],
+"arun_m3promise": [
+{
+"f": "arun_m3promise1",
+"who": "arun",
+"t": "I can promise ninety-four percent of it, Chief.",
+"d": 2.74
+}
+],
+"arun_m3who": [
+{
+"f": "arun_m3who1",
+"who": "arun",
+"t": "Empty for thirty years, and the lights work. That's not a fault. That's a person.",
+"d": 4.91
+}
+],
+"arun_m3paint": [
+{
+"f": "arun_m3paint1",
+"who": "arun",
+"t": "Regulation white is perfectly good, thank you.",
+"d": 2.93
+}
+],
+"arun_m3talk": [
+{
+"f": "arun_m3talk1",
+"who": "arun",
+"t": "Talking first is good manners, and good tactics.",
+"d": 3.21
+}
+],
+"arun_m3shoot": [
+{
+"f": "arun_m3shoot1",
+"who": "arun",
+"t": "If they fire first, the manual is very clear.",
+"d": 3.03
+}
+],
+"arun_m3unsure": [
+{
+"f": "arun_m3unsure1",
+"who": "arun",
+"t": "I looked for a chapter on it. There isn't one.",
+"d": 2.54
+}
+],
+"arun_m3no": [
+{
+"f": "arun_m3no1",
+"who": "arun",
+"t": "We've checked the map. It isn't your road.",
+"d": 2.33
+}
+],
+"arun_m3get": [
+{
+"f": "arun_m3get1",
+"who": "arun",
+"t": "That shuttle does not belong to you. Release it.",
+"d": 2.78
+}
+],
+"arun_m3board": [
+{
+"f": "arun_m3board1",
+"who": "arun",
+"t": "Two engines, and no mistakes. Understood.",
+"d": 2.98
+}
+],
+"arun_m3done": [
+{
+"f": "arun_m3done1",
+"who": "arun",
+"t": "Payment received in full. Thank you.",
+"d": 2.35
+}
+],
+"arun_m3eat": [
+{
+"f": "arun_m3eat1",
+"who": "arun",
+"t": "A bath, at exactly forty degrees. I've earned it.",
+"d": 3.2
+}
+]
+}

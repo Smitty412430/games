@@ -1,0 +1,81 @@
+/* One family, big and quiet, over the live picture. Marigold is only ever used for what you can act on. */
+:root { --ink: #081421; --bone: #f3ecdc; --gold: #ffb02e; --petal: #d9730d; --sky: #8fd8ff; --foe: #ff5470; --face: "Futura", "Jost", "Century Gothic", "Trebuchet MS", sans-serif; }
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: var(--ink); color: var(--bone); font-family: var(--face); font-weight: 500; }
+[hidden] { display: none !important; }
+canvas { position: fixed; inset: 0; width: 100%; height: 100%; display: block; }
+#hud, #fade { pointer-events: none; }
+#fade { position: fixed; inset: 0; background: #000; opacity: 0; }
+#menu { position: fixed; inset: 0; padding: clamp(1.5rem, 6vh, 4.5rem) clamp(1.5rem, 5vw, 6rem); display: flex; flex-direction: column; justify-content: flex-end; align-items: flex-start; background: linear-gradient(90deg, rgba(5, 12, 22, .86), rgba(5, 12, 22, .5) 34%, rgba(5, 12, 22, 0) 62%); }
+#menu.solid { justify-content: center; background: linear-gradient(90deg, rgba(5, 12, 22, .94), rgba(5, 12, 22, .86) 45%, rgba(5, 12, 22, .35)); }
+h1 { margin: 0 0 .22em -.045em; font-weight: 500; font-size: clamp(3.2rem, 13.5vh, 8.6rem); line-height: .9; letter-spacing: -.035em; max-width: 7ch; text-wrap: balance; }
+.solid h1 { font-size: clamp(2.2rem, 7vh, 4rem); max-width: none; margin-bottom: .5em; letter-spacing: -.02em; }
+#lead { max-width: 34rem; font-size: 1.15rem; line-height: 1.5; margin-bottom: 1.6rem; }
+#lead:empty { display: none; }
+#lead p { margin: 0 0 .8rem; }
+#items { display: flex; flex-direction: column; align-items: stretch; width: min(27rem, 100%); overflow-y: auto; scrollbar-width: none; margin-left: -1rem; padding: 2px; }
+button { appearance: none; display: flex; justify-content: space-between; gap: 1.5rem; border: 0; background: none; color: inherit; font: inherit; font-size: 1.3rem; line-height: 1.2; text-align: left; padding: .5rem 1rem; cursor: pointer; flex: none; }
+button.big { font-size: 1.9rem; padding-block: .6rem; }
+button .v { color: var(--gold); }
+button:hover { color: var(--gold); }
+button:focus-visible, button.sel { outline: none; background: var(--gold); color: var(--ink); }
+button:focus-visible .v, button.sel .v { color: var(--ink); }
+#note { min-height: 3em; max-width: 27rem; margin: 1rem 0 0; font-size: 1.02rem; line-height: 1.45; color: #cfd6da; }
+#skip { position: fixed; right: clamp(1.5rem, 4vw, 4rem); bottom: 2rem; margin: 0; font-size: 1.05rem; text-shadow: 0 1px 6px #000; }
+#skip b { color: var(--gold); font-weight: 500; }
+#loading { position: fixed; inset: 0; display: grid; place-items: center; background: var(--ink); font-size: 1.6rem; }
+#err { position: fixed; right: 1rem; top: 1rem; max-width: 40rem; max-height: 60vh; overflow: auto; padding: 1rem; background: #a31f35; color: #fff; font: 14px/1.4 Menlo, monospace; white-space: pre-wrap; z-index: 9; }
+table { border-collapse: collapse; font-size: 1.05rem; }
+td, th { text-align: left; font-weight: 500; padding: .2rem 1.6rem .2rem 0; } th { color: var(--gold); } td + td { color: #dfe6e6; }
+.result { width: max-content; max-width: 90vw; display: grid; grid-template-columns: auto 1fr; gap: 0 2.2rem; align-items: center; margin-bottom: .4rem; }
+.result svg { width: clamp(9rem, 25vh, 14rem); display: block; }
+.result dl { margin: 0; display: grid; grid-template-columns: auto auto; gap: .28rem 1.4rem; justify-content: start; } .result dt { color: #cfd6da; } .result dt, .result dd { white-space: nowrap; } .result dd { margin: 0; }
+@media (max-height: 700px) { button { padding-block: .3rem; font-size: 1.1rem; } button.big { font-size: 1.5rem; } #lead { margin-bottom: .8rem; font-size: 1rem; } table { font-size: .92rem; } #note { min-height: 2em; margin-top: .5rem; } }
+@media (prefers-reduced-motion: no-preference) { #menu:not([hidden]) .petal { animation: open .5s cubic-bezier(.2, .8, .3, 1.2) backwards; animation-delay: calc(var(--i) * 60ms + .2s); } @keyframes open { from { transform: rotate(var(--a)) scale(0); } } }
+
+/* Choose your pilot: four tall portraits, edge to edge. The one you are on opens; the others wait in the dark. */
+#menu.pilots { padding: 0; display: block; background: #050c16; }
+.pilots h1 { position: absolute; z-index: 2; left: clamp(1.5rem, 3vw, 3.5rem); top: clamp(1.2rem, 4vh, 2.6rem); margin: 0; max-width: none; font-size: clamp(1.8rem, 5.2vh, 3.2rem); letter-spacing: -.02em; line-height: 1; text-shadow: 0 2px 22px rgba(5, 12, 22, .9); pointer-events: none; }
+.pilots #note, .pilots #lead { display: none; }
+.pilots #items { position: absolute; inset: 0; width: auto; margin: 0; padding: 0; flex-direction: row; gap: 3px; overflow: hidden; }
+button.pilot { position: relative; flex: 1 1 0; min-width: 0; padding: 0; overflow: hidden; color: var(--bone); background: #081421; transition: flex-grow .38s cubic-bezier(.3, .8, .3, 1); }
+.pilot img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 22%; filter: saturate(.35) brightness(.5); transition: filter .38s; }
+.pilot .who { position: absolute; left: 0; right: 0; bottom: 0; padding: 9rem clamp(1rem, 2vw, 2.4rem) clamp(1.4rem, 5vh, 3rem); background: linear-gradient(0deg, rgba(5, 12, 22, .94), rgba(5, 12, 22, .72) 42%, rgba(5, 12, 22, 0)); }
+.pilot .name { display: block; font-size: clamp(1.7rem, 5vh, 3rem); line-height: 1; letter-spacing: -.02em; }
+.pilot .line { display: block; width: min(25rem, 38vw); height: 0; opacity: 0; font-size: clamp(1rem, 2.3vh, 1.3rem); line-height: 1.35; transition: opacity .2s; }
+.pilot:focus, .pilot:hover, .pilot.sel { flex-grow: 2.1; outline: none; background: #081421; color: var(--bone); }
+.pilot:focus img, .pilot.sel img { filter: none; }
+.pilot:focus .name, .pilot.sel .name { color: var(--gold); font-size: clamp(2.4rem, 8.6vh, 5.4rem); }
+.pilot:focus .line, .pilot.sel .line { height: auto; margin-top: .7rem; opacity: 1; transition-delay: .18s; }
+.pilots .plain { position: absolute; z-index: 2; right: clamp(1rem, 2.4vw, 2.8rem); top: clamp(1rem, 3.4vh, 2.2rem); text-shadow: 0 1px 10px #050c16; }
+/* Talking on the deck: whoever is speaking, large, over the live hangar. */
+#talk { position: fixed; inset: auto 0 0; display: flex; align-items: flex-end; gap: clamp(1.2rem, 2.6vw, 3rem); padding-right: clamp(1.5rem, 4vw, 4rem); background: linear-gradient(0deg, rgba(5, 12, 22, .93), rgba(5, 12, 22, .74) 62%, rgba(5, 12, 22, 0)); }
+#talker { position: static; flex: none; width: auto; height: min(52vh, 34rem); aspect-ratio: 3 / 4; }
+#said { flex: 1; min-width: 0; height: min(40vh, 24rem); display: flex; flex-direction: column; }
+#said p { margin: 0; } #saidby { color: var(--sky); font-size: 1.15rem; } #saidby b { font-weight: 500; font-size: 1.5rem; margin-right: .6rem; } #saidby.you { color: var(--gold); }
+#words { max-width: 36rem; margin-top: .45rem !important; font-size: clamp(1.25rem, 3vh, 1.75rem); line-height: 1.3; text-wrap: pretty; }
+#replies { display: flex; flex-direction: column; align-items: flex-start; margin: .9rem 0 0 -1rem; }
+#replies button { max-width: 38rem; font-size: clamp(1.1rem, 2.5vh, 1.45rem); padding-block: .38rem; }
+@media (prefers-reduced-motion: reduce) { .pilot, .pilot img, .pilot .line { transition: none; } }
+@media (max-width: 760px) { #talker { height: 30vh; } }
+
+/* The mission map: one course, rising to Second Morning. Each stop is a marigold that fills with the petals you won there. */
+#menu.map { display: block; padding: 0; background: linear-gradient(0deg, rgba(5, 12, 22, .96), rgba(5, 12, 22, .84) 60%, rgba(5, 12, 22, .72)); overflow: hidden; }
+.map h1 { position: absolute; left: clamp(1.5rem, 3vw, 3.5rem); top: clamp(1.2rem, 4vh, 2.6rem); margin: 0; max-width: none; font-size: clamp(1.8rem, 5.2vh, 3.2rem); letter-spacing: -.02em; line-height: 1; }
+.map #lead { position: absolute; inset: 0; max-width: none; margin: 0; }
+.course { position: absolute; inset: 0; width: 100%; height: 100%; }
+.course path { fill: none; stroke: #8fd8ff; stroke-opacity: .55; stroke-width: 2.5px; vector-effect: non-scaling-stroke; }
+.planet { position: absolute; right: -13vh; top: -21vh; width: 46vh; height: 46vh; border-radius: 50%; background: radial-gradient(circle at 22% 74%, #b9e2f2, #5a9fc0 22%, #2a5f80 46%, #12324a 66%, #071524 84%); }
+.later { position: absolute; width: 1rem; height: 1rem; margin: -.5rem; border-radius: 50%; background: #0c1a29; border: 2px solid #7d8d99; }
+.map #lead .unbuilt { position: absolute; margin: 3.4rem 0 0; transform: translateX(-30%); font-size: 1.05rem; color: #aab6be; white-space: nowrap; }
+.map #items { position: absolute; inset: 0; width: auto; margin: 0; padding: 0; display: block; overflow: visible; pointer-events: none; }
+.map #items button { pointer-events: auto; }
+button.stop { --s: clamp(5.4rem, 15vh, 9rem); position: absolute; display: block; width: 15rem; margin-left: -7.5rem; margin-top: calc(var(--s) / -2); padding: 0; text-align: center; background: none !important; color: var(--bone); }
+.stop .bloom { display: block; width: var(--s); height: var(--s); margin: 0 auto; border-radius: 50%; background: #081421; transition: transform .25s cubic-bezier(.2, .8, .3, 1.2); } .stop .bloom svg { display: block; width: 100%; height: 100%; }
+.stop .name { display: block; margin-top: .5rem; font-size: clamp(1.25rem, 3.2vh, 1.9rem); line-height: 1.1; } .stop .v, .stop:focus-visible .v, .stop.sel .v { display: block; margin-top: .25rem; font-size: 1.05rem; color: #cfd6da; }
+.stop.shut .name, .stop.shut .v { color: #93a1ab; } .stop.shut .bloom { background: none; }
+.stop:focus .name, .stop.sel .name { color: var(--gold); } .stop:focus .bloom, .stop.sel .bloom { margin-bottom: 1.3rem; } .stop:focus .bloom, .stop.sel .bloom { transform: scale(1.16); box-shadow: 0 0 0 3px var(--gold); } .stop.shut:focus .name, .stop.shut.sel .name { color: var(--bone); } .stop.shut:focus .bloom, .stop.shut.sel .bloom { box-shadow: 0 0 0 3px #93a1ab; }
+.map .plain { position: absolute; right: clamp(1rem, 2.4vw, 2.8rem); bottom: clamp(1rem, 3.4vh, 2.2rem); }
+.map #note { position: absolute; right: clamp(8rem, 14vw, 15rem); bottom: clamp(1.4rem, 5vh, 3.4rem); width: min(33rem, 44vw); max-width: none; min-height: 9.5rem; margin: 0; font-size: 1.25rem; line-height: 1.4; color: var(--bone); } .map #note b { display: block; margin-bottom: .3rem; font-weight: 500; font-size: clamp(1.8rem, 5vh, 2.8rem); line-height: 1.05; letter-spacing: -.02em; } .map #note span { display: block; margin-top: .5rem; font-size: 1.05rem; color: #cfd6da; }
+@media (prefers-reduced-motion: reduce) { .stop .bloom { transition: none; } }
+@media (max-width: 760px) { button.stop { width: 7.5rem; margin-left: -3.75rem; --s: 4.4rem; } .map #note { left: 1.5rem; right: auto; width: calc(100vw - 8rem); } .map #lead .unbuilt { display: none; } }
