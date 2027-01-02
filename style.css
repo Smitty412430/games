@@ -51,4 +51,9 @@ footer { text-align: center; margin: 34px auto 0; max-width: 640px; font-size: 1
 .padsel, input.padsel + span { outline: 4px solid var(--padsel, #ffd23e) !important; outline-offset: 3px !important; box-shadow: 0 0 0 3px #0b0e12, 0 0 0 9px rgba(0, 0, 0, .45) !important; }
 .card.padsel { transform: translateY(-4px); border-color: var(--c); }
 
-.sign { display: block; width: min(520px, 100%); height: auto; margin: 0 auto; }
+.sign { display: block; width: min(760px, 100%); height: auto; margin: 0 auto;
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 4%, #000 96%, transparent), linear-gradient(to bottom, #000 84%, transparent);
+  -webkit-mask-composite: source-in;
+  mask-image: linear-gradient(to right, transparent, #000 4%, #000 96%, transparent), linear-gradient(to bottom, #000 84%, transparent);
+  mask-composite: intersect; }
+.updates { margin-top: 10px; font-size: 14px; line-height: 1.5; color: #b9c1cc; }
