@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-+CEpgfIxvl9PwuIwdOSvBLna1coOcfkBs94AKhcPtQg='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self' blob: wss://broker.emqx.io:8084 wss://broker.hivemq.com:8884 wss://test.mosquitto.org:8081; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Convoy Breaker</title><link rel="icon" href="data:,"><link rel="stylesheet" href="style.css?v=20270102b">
+<script>
+  // Any JavaScript error is shown on screen so it can be reported back.
+  (function () {
+    function show(m) { var b = document.getElementById('err'); if (!b) return setTimeout(function () { show(m); }, 50); b.hidden = false; b.textContent += m + '\n'; }
+    addEventListener('error', function (e) { show(e.message ? e.message + ' (' + (e.filename || '').split('/').pop() + ':' + e.lineno + ')' : 'Failed to load ' + (e.target.src || e.target.href)); }, true);
+    addEventListener('unhandledrejection', function (e) { show(String(e.reason && e.reason.message || e.reason)); });
+  })();
+</script>
+</head>
+<body>
+<canvas id="view"></canvas>
+<div id="wet"></div>
+<canvas id="marks" hidden></canvas>
+
+<div id="hud" hidden>
+  <div id="dim"></div>
+  <header id="ins" role="status" hidden><p id="insT"></p><p id="insK"></p><p id="insP" hidden></p></header>
+  <section id="gauges">
+    <span class="lbl">Speed</span><ol class="sw"><li id="sp0">Stop</li><li id="sp1">Half</li><li id="sp2">Full</li></ol><span class="ks" id="kSpeed"></span><em id="kn"></em>
+    <span class="lbl">Depth</span><ol class="sw"><li id="dp0">Surface</li><li id="dp1">Dived</li></ol><span class="ks" id="kDepth"></span><em id="dn"></em>
+    <span class="lbl">Periscope</span><ol class="sw"><li id="sc0">Down</li><li id="sc1">Up</li></ol><span class="ks" id="kScope"></span><em id="scn"></em>
+    <span class="lbl">Torpedoes</span><div id="pips"></div><span class="ks" id="kFire"></span><em id="ld"></em>
+    <span class="lbl">Hull</span><div class="bar"><i id="hull"></i></div><span></span><em id="hp"></em>
+  </section>
+  <section id="eyeL" hidden>
+    <p>Zoom<span class="ks" id="kZoom"></span></p><ol><li id="zm0">1.5x</li><li id="zm1">3x</li><li id="zm2">6x</li></ol>
+    <p>Turn<span class="ks" id="kTurn"></span></p><p>Lower<span class="ks" id="kDown"></span></p>
+  </section>
+  <section id="eyeR">
+    <div id="ship" hidden><h3 id="shN"></h3><p id="shT"></p><div><dl><dt>Distance</dt><dd id="shD"></dd><dt>Speed</dt><dd id="shS"></dd><dt>Heading</dt><dd id="shH"></dd></dl><canvas id="shP"></canvas></div><p id="shW"></p></div>
+    <div id="miss" hidden><h3 id="miT"></h3><canvas id="miP"></canvas><p id="miH"></p></div>
+  </section>
+  <section id="right">
+    <canvas id="plot"></canvas>
+    <p id="legend"><span class="a">Cargo ship</span><span class="b">Destroyer</span><span class="m" id="legM" hidden>They search here</span></p>
+    <div id="hear"><p>Can they hear you? <b id="earT">No</b></p><div class="bar"><i id="ear"></i></div></div>
+  </section>
+  <section id="duel" hidden><p><b id="duT"></b><span id="duS"></span></p><p id="duN"></p><p id="netTag"></p></section>
+  <section id="bridge" hidden>
+    <span class="lbl">Steer</span><em class="wide">Left and right</em><span class="ks" id="bkT"></span><em></em>
+    <span class="lbl">Speed</span><ol class="sw"><li id="bs0">Stop</li><li id="bs1">Half</li><li id="bs2">Full</li></ol><span class="ks" id="bkS"></span><em id="bdKn"></em>
+    <span class="lbl">Sonar ping</span><div class="bar"><i id="bdPing"></i></div><span class="ks" id="bkP"></span><em id="bdPw"></em>
+    <span class="lbl">Depth charges</span><div id="bdPips"></div><span class="ks" id="bkC"></span><em id="bdCw"></em>
+    <span class="lbl">Binoculars</span><ol class="sw"><li id="bg0">Down</li><li id="bg1">Up</li></ol><span class="ks" id="bkG"></span><em></em>
+    <span class="lbl">Hull</span><div class="bar"><i id="bdHull"></i></div><em id="bdHp" class="two"></em>
+  </section>
+  <div id="low"><p id="note1" hidden></p><p id="subs" hidden></p></div>
+</div>
+
+<section id="brief" hidden><canvas id="briefMap"></canvas><div id="briefCard"><h2 id="briefH">Briefing</h2><ol id="briefSteps"></ol><p id="briefSub"></p><p id="briefNew" hidden></p><div class="row"><button id="briefGo" type="button" data-first>Start the mission</button></div><p class="hint">Enter, or A on the controller</p></div></section>
+
+<main id="menu" hidden>
+  <canvas id="chart" hidden></canvas>
+  <div class="col"><h1 id="mTitle"></h1><div id="lead"></div><div id="items"></div><p id="note"></p><p id="bestLine"></p><div id="foot"></div></div>
+  <aside id="how" hidden><h2>How to play</h2><ol>
+    <li><b>Get close</b> to the cargo ships, about 700 to 900 metres.</li>
+    <li><b>Raise the periscope</b> to aim. It works near the surface, so come up first if you are deep.</li>
+    <li><b>Turn it, zoom in and fire.</b> Beginner torpedoes steer themselves. On the other levels, aim ahead of the ship.</li>
+    <li><b>Then leave that spot.</b> Firing shows them where you are. Dive, and go at half speed: full speed is loud.</li></ol>
+    <p class="more">Every key and button is listed under Controls.</p></aside>
+  <p class="cred">A home-made game. Every name, ship and place in it is invented. Sky, rock, sand and rust photos: Poly Haven (CC0).</p>
+</main>
+<div id="fade"></div>
+<div id="loading"><p>Flooding the tubes</p></div><pre id="err" hidden></pre>
+<script type="module" src="game.js?v=20270102b"></script>
+</body>
+</html>

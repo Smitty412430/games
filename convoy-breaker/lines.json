@@ -1,0 +1,536 @@
+{
+"brief1": [
+{
+"f": "brief11",
+"who": "hale",
+"t": "Captain. Three cargo ships are coming through Skerrow Sound, with one destroyer guarding them.",
+"d": 5.57
+}
+],
+"brief2": [
+{
+"f": "brief21",
+"who": "hale",
+"t": "We sail up to the cargo ships and sink them with torpedoes. The torpedoes steer themselves.",
+"d": 6.01
+}
+],
+"brief3": [
+{
+"f": "brief31",
+"who": "hale",
+"t": "Then the destroyer will come for us. We dive, go slowly, and creep away.",
+"d": 4.49
+}
+],
+"smoke": [
+{
+"f": "smoke1",
+"who": "tobin",
+"t": "Smoke on the horizon, Captain! That will be the convoy.",
+"d": 3.32
+}
+],
+"dive": [
+{
+"f": "dive1",
+"who": "hale",
+"t": "Dive, dive, dive!",
+"d": 1.49
+}
+],
+"surface": [
+{
+"f": "surface1",
+"who": "hale",
+"t": "Surfacing.",
+"d": 0.99
+}
+],
+"range": [
+{
+"f": "range1",
+"who": "hale",
+"t": "That ship is in range, Captain. Fire when you are ready.",
+"d": 3.43
+}
+],
+"fire": [
+{
+"f": "fire1",
+"who": "hale",
+"t": "Torpedo away!",
+"d": 1.49
+},
+{
+"f": "fire2",
+"who": "hale",
+"t": "Fire! Running straight and true.",
+"d": 2.11
+}
+],
+"hit": [
+{
+"f": "hit1",
+"who": "rusk",
+"t": "Hit! We hit her!",
+"d": 1.04
+},
+{
+"f": "hit2",
+"who": "rusk",
+"t": "That is a hit, Captain!",
+"d": 1.48
+}
+],
+"sinking": [
+{
+"f": "sinking1",
+"who": "hale",
+"t": "She is breaking up. She is going down!",
+"d": 2.6
+},
+{
+"f": "sinking2",
+"who": "hale",
+"t": "She is finished. She is sinking!",
+"d": 2.18
+}
+],
+"miss": [
+{
+"f": "miss1",
+"who": "rusk",
+"t": "That torpedo missed, Captain.",
+"d": 1.78
+},
+{
+"f": "miss2",
+"who": "rusk",
+"t": "That one has run out. A miss.",
+"d": 1.85
+}
+],
+"hunted": [
+{
+"f": "hunted1",
+"who": "hale",
+"t": "The destroyer is coming for us. Dive, then go slowly and quietly.",
+"d": 4.46
+}
+],
+"pinged": [
+{
+"f": "pinged1",
+"who": "rusk",
+"t": "They have us on sonar!",
+"d": 1.46
+},
+{
+"f": "pinged2",
+"who": "rusk",
+"t": "Ping on the hull. They know where we are.",
+"d": 2.13
+}
+],
+"run": [
+{
+"f": "run1",
+"who": "rusk",
+"t": "He is speeding up. He is starting his run!",
+"d": 2.44
+},
+{
+"f": "run2",
+"who": "rusk",
+"t": "Propellers getting louder. He is coming straight for us!",
+"d": 2.98
+}
+],
+"charges": [
+{
+"f": "charges1",
+"who": "rusk",
+"t": "Splashes! Depth charges in the water!",
+"d": 2.18
+},
+{
+"f": "charges2",
+"who": "rusk",
+"t": "Charges coming down!",
+"d": 1.26
+}
+],
+"shaken": [
+{
+"f": "shaken1",
+"who": "brannock",
+"t": "That was close.",
+"d": 1.22
+},
+{
+"f": "shaken2",
+"who": "brannock",
+"t": "Hold on to something!",
+"d": 1.51
+}
+],
+"critical": [
+{
+"f": "critical1",
+"who": "brannock",
+"t": "The hull cannot take much more of this!",
+"d": 2.12
+}
+],
+"gun": [
+{
+"f": "gun1",
+"who": "tobin",
+"t": "They are shooting at us! Get us under!",
+"d": 2.42
+}
+],
+"ram": [
+{
+"f": "ram1",
+"who": "hale",
+"t": "Collision! He has run right over us!",
+"d": 2.43
+}
+],
+"spotted": [
+{
+"f": "spotted1",
+"who": "tobin",
+"t": "They have seen us! Dive, Captain!",
+"d": 2.39
+}
+],
+"lostUs": [
+{
+"f": "lostUs1",
+"who": "rusk",
+"t": "The pinging is fading. I think he has lost us.",
+"d": 2.69
+},
+{
+"f": "lostUs2",
+"who": "rusk",
+"t": "He is turning away. He has lost us.",
+"d": 2.21
+}
+],
+"again": [
+{
+"f": "again1",
+"who": "hale",
+"t": "We have shaken him. The cargo ships are still out there, Captain.",
+"d": 3.8
+}
+],
+"clear": [
+{
+"f": "clear1",
+"who": "hale",
+"t": "We are clear, Captain. Well done.",
+"d": 2.2
+}
+],
+"won": [
+{
+"f": "won1",
+"who": "hale",
+"t": "Setting course for home. The crew will not forget today.",
+"d": 3.37
+}
+],
+"lostBoat": [
+{
+"f": "lostBoat1",
+"who": "brannock",
+"t": "She is going down. Abandon ship!",
+"d": 2.1
+}
+],
+"escaped": [
+{
+"f": "escaped1",
+"who": "hale",
+"t": "The convoy has reached the shore guns. We have lost them.",
+"d": 3.47
+}
+],
+"briefT1": [
+{
+"f": "briefT11",
+"who": "hale",
+"t": "A short training run, Captain. We will move, dive, and try the periscope. Nobody is hunting us today.",
+"d": 6.32
+}
+],
+"briefT2": [
+{
+"f": "briefT21",
+"who": "hale",
+"t": "Two cargo ships and one destroyer. Aim through the periscope, then fire. These torpedoes steer themselves.",
+"d": 7.02
+}
+],
+"briefM2": [
+{
+"f": "briefM21",
+"who": "hale",
+"t": "These torpedoes run straight. Put the crosshairs on the round mark, ahead of the ship, then fire.",
+"d": 5.91
+}
+],
+"briefH1": [
+{
+"f": "briefH11",
+"who": "hale",
+"t": "Three cargo ships in Skerrow Sound, Captain. Two destroyers are guarding them, and both are listening.",
+"d": 6.43
+}
+],
+"briefH2": [
+{
+"f": "briefH21",
+"who": "hale",
+"t": "The torpedoes run straight, and there is no aiming mark this time. You judge how far ahead to aim.",
+"d": 6.03
+}
+],
+"briefH3": [
+{
+"f": "briefH31",
+"who": "hale",
+"t": "Sink what you can. Then get well clear of both destroyers, and stay quiet.",
+"d": 4.92
+}
+],
+"scopeUp": [
+{
+"f": "scopeUp1",
+"who": "hale",
+"t": "Up periscope.",
+"d": 1.19
+}
+],
+"found": [
+{
+"f": "found1",
+"who": "tobin",
+"t": "There is a ship out there, Captain. Take a look.",
+"d": 2.82
+}
+],
+"trainDone": [
+{
+"f": "trainDone1",
+"who": "hale",
+"t": "Good work, Captain. Now we do it for real.",
+"d": 2.69
+}
+],
+"missAhead": [
+{
+"f": "missAhead1",
+"who": "rusk",
+"t": "Missed. It passed ahead of her.",
+"d": 1.72
+}
+],
+"missBehind": [
+{
+"f": "missBehind1",
+"who": "rusk",
+"t": "Missed. It passed behind her.",
+"d": 1.64
+}
+],
+"missShort": [
+{
+"f": "missShort1",
+"who": "rusk",
+"t": "It ran out before it reached her.",
+"d": 1.75
+}
+],
+"huntedTop": [
+{
+"f": "huntedTop1",
+"who": "rusk",
+"t": "Destroyers are coming for us, Captain.",
+"d": 2.06
+}
+],
+"empty": [
+{
+"f": "empty1",
+"who": "hale",
+"t": "That was our last torpedo. We have to go home, Captain.",
+"d": 3.61
+}
+],
+"briefL1": [
+{
+"f": "briefL11",
+"who": "hale",
+"t": "Cargo ships tonight, Captain. It is black out there, so we can stay on the surface.",
+"d": 5.02
+}
+],
+"briefL2": [
+{
+"f": "briefL21",
+"who": "hale",
+"t": "They have searchlights. Keep out of the beam, or go under it.",
+"d": 3.53
+}
+],
+"briefL3": [
+{
+"f": "briefL31",
+"who": "hale",
+"t": "Hit them, and then leave that spot. They will come looking.",
+"d": 3.28
+}
+],
+"briefN1": [
+{
+"f": "briefN11",
+"who": "hale",
+"t": "They call this place The Teeth, Captain. Three cargo ships are coming through the rocks.",
+"d": 5.05
+}
+],
+"briefN2": [
+{
+"f": "briefN21",
+"who": "hale",
+"t": "Find a gap between two rocks, and fire through it.",
+"d": 3.01
+}
+],
+"briefN3": [
+{
+"f": "briefN31",
+"who": "hale",
+"t": "Then put a rock between us and them. They cannot hear through stone.",
+"d": 4.04
+}
+],
+"briefA1": [
+{
+"f": "briefA11",
+"who": "hale",
+"t": "Three cargo ships in Gull Roads, Captain. And this time they have a plane.",
+"d": 4.99
+}
+],
+"briefA2": [
+{
+"f": "briefA21",
+"who": "hale",
+"t": "When we fire, it will bomb that very spot. Under water we will not hear it coming.",
+"d": 5.13
+}
+],
+"briefA3": [
+{
+"f": "briefA31",
+"who": "hale",
+"t": "So fire, and move. Do not wait to watch.",
+"d": 2.92
+}
+],
+"briefP1": [
+{
+"f": "briefP11",
+"who": "hale",
+"t": "There she is, Captain. The Marrowgate. The biggest ship on this coast, and well guarded.",
+"d": 5.14
+}
+],
+"briefP2": [
+{
+"f": "briefP21",
+"who": "hale",
+"t": "She will take three torpedoes. Make every one count.",
+"d": 3.45
+}
+],
+"briefP3": [
+{
+"f": "briefP31",
+"who": "hale",
+"t": "If they drive us off, we slip away, and we come back for her.",
+"d": 3.8
+}
+],
+"beam": [
+{
+"f": "beam1",
+"who": "tobin",
+"t": "Searchlight! It is right on us!",
+"d": 2.15
+}
+],
+"plane": [
+{
+"f": "plane1",
+"who": "tobin",
+"t": "Plane! It is turning towards us!",
+"d": 2.28
+}
+],
+"bombs": [
+{
+"f": "bombs1",
+"who": "tobin",
+"t": "Bombs falling!",
+"d": 1.41
+}
+],
+"searching": [
+{
+"f": "searching1",
+"who": "rusk",
+"t": "They are heading for the spot we fired from. Time to leave, Captain.",
+"d": 3.68
+}
+],
+"prizeHit": [
+{
+"f": "prizeHit1",
+"who": "hale",
+"t": "She is hit, but still afloat. Again!",
+"d": 2.59
+}
+],
+"choice": [
+{
+"f": "choice1",
+"who": "hale",
+"t": "They have lost us, Captain. Do we go after the convoy, or head home?",
+"d": 4.13
+}
+],
+"chase": [
+{
+"f": "chase1",
+"who": "hale",
+"t": "Coming about. The convoy has slowed down, so we can catch it.",
+"d": 3.87
+}
+],
+"home": [
+{
+"f": "home1",
+"who": "hale",
+"t": "Setting course for home, Captain. We will get the rest another day.",
+"d": 3.94
+}
+]
+}
