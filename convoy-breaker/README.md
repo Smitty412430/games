@@ -8,7 +8,8 @@ Three ways to play. **The submarine:** find the cargo ships, aim through the per
 
 1. Head for the red circle. The submarine is somewhere inside it.
 2. Ping to find it. Half speed hears best.
-3. Sail right over it and drop depth charges.
+3. Sail right over it and drop depth charges. You start with 12 drops (10 on Top).
+4. Out of charges? Go back to the **supply ship**, the green and white one behind the cargo ships, marked with a green S on the round map. Slow to half beside it for about ten seconds and you are full again, as often as you like. The clock and the submarine do not wait.
 
 Watch for clues: a torpedo's white wake points back to the submarine, a periscope gives it away, and a damaged submarine leaks oil. If a torpedo comes at you, turn hard. The computer submarine only knows where you are if it can hear or see you.
 

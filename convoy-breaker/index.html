@@ -3,7 +3,7 @@
 <head>
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-+CEpgfIxvl9PwuIwdOSvBLna1coOcfkBs94AKhcPtQg='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self' blob: wss://broker.emqx.io:8084 wss://broker.hivemq.com:8884 wss://test.mosquitto.org:8081; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Convoy Breaker</title><link rel="icon" href="data:,"><link rel="stylesheet" href="style.css?v=20270102c">
+<title>Convoy Breaker</title><link rel="icon" href="data:,"><link rel="stylesheet" href="style.css?v=20270102d">
 <script>
   // Any JavaScript error is shown on screen so it can be reported back.
   (function () {
@@ -38,7 +38,7 @@
   </section>
   <section id="right">
     <canvas id="plot"></canvas>
-    <p id="legend"><span class="a">Cargo ship</span><span class="b">Destroyer</span><span class="m" id="legM" hidden>They search here</span></p>
+    <p id="legend"><span class="a">Cargo ship</span><span class="b">Destroyer</span><span class="s">Supply ship</span><span class="m" id="legM" hidden>They search here</span></p>
     <div id="hear"><p>Can they hear you? <b id="earT">No</b></p><div class="bar"><i id="ear"></i></div></div>
   </section>
   <section id="duel" hidden><p><b id="duT"></b><span id="duS"></span></p><p id="duN"></p><p id="netTag"></p></section>
@@ -68,6 +68,6 @@
 </main>
 <div id="fade"></div>
 <div id="loading"><p>Flooding the tubes</p></div><pre id="err" hidden></pre>
-<script type="module" src="game.js?v=20270102c"></script>
+<script type="module" src="game.js?v=20270102d"></script>
 </body>
 </html>
