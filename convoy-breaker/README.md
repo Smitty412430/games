@@ -1,8 +1,16 @@
 # Convoy Breaker
 
-You command a submarine: find the cargo ships, aim through the periscope, and get away before the destroyer finds you. Two short training missions, then five missions on two levels. Or play a friend online: one of you has the submarine, the other the destroyer. It runs in your web browser. No install, no account.
+Three ways to play. **The submarine:** find the cargo ships, aim through the periscope, and get away before the destroyer finds you (two short training missions, then five missions on two levels). **The destroyer:** a submarine is attacking your convoy, so hunt it down with sonar and depth charges before it sinks the ships (three levels, up to five minutes each). **Online:** play a friend, one in each. It runs in your web browser. No install, no account.
 
 **Needs a keyboard or a controller.** It has no touch controls, so it cannot be played on a phone. It wants a fairly recent computer. The first visit loads about 12 MB. If it feels slow, choose Graphics: Low in Settings.
+
+## Playing the destroyer alone (new, and only tested by script so far)
+
+1. Head for the red circle. The submarine is somewhere inside it.
+2. Ping to find it. Half speed hears best.
+3. Sail right over it and drop depth charges.
+
+Watch for clues: a torpedo's white wake points back to the submarine, a periscope gives it away, and a damaged submarine leaks oil. If a torpedo comes at you, turn hard. The computer submarine only knows where you are if it can hear or see you.
 
 ## Playing a friend online (new, and lightly tested)
 

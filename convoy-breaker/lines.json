@@ -532,5 +532,141 @@
 "t": "Setting course for home, Captain. We will get the rest another day.",
 "d": 3.94
 }
+],
+"hStart": [
+{
+"f": "hStart1",
+"who": "marrin",
+"t": "There is a submarine out there, Captain. Keep it off the convoy.",
+"d": 3.05
+}
+],
+"hTorp": [
+{
+"f": "hTorp1",
+"who": "marrin",
+"t": "Torpedo in the water! Follow its wake back!",
+"d": 2.4
+},
+{
+"f": "hTorp2",
+"who": "marrin",
+"t": "Torpedo! It came from over there!",
+"d": 1.98
+}
+],
+"hTorpUs": [
+{
+"f": "hTorpUs1",
+"who": "marrin",
+"t": "Torpedo coming at us! Hard over!",
+"d": 2.07
+}
+],
+"hEcho": [
+{
+"f": "hEcho1",
+"who": "teague",
+"t": "Echo! We have it, Captain.",
+"d": 1.48
+},
+{
+"f": "hEcho2",
+"who": "teague",
+"t": "Contact! It is right there.",
+"d": 1.7
+}
+],
+"hScope": [
+{
+"f": "hScope1",
+"who": "marrin",
+"t": "Periscope! Run it down!",
+"d": 1.56
+}
+],
+"hCharges": [
+{
+"f": "hCharges1",
+"who": "marrin",
+"t": "Depth charges away!",
+"d": 1.41
+},
+{
+"f": "hCharges2",
+"who": "marrin",
+"t": "Charges going in!",
+"d": 1.27
+}
+],
+"hHit": [
+{
+"f": "hHit1",
+"who": "teague",
+"t": "We hit it! There is oil coming up.",
+"d": 1.94
+},
+{
+"f": "hHit2",
+"who": "teague",
+"t": "That hurt it! Follow the oil.",
+"d": 1.74
+}
+],
+"hMiss": [
+{
+"f": "hMiss1",
+"who": "teague",
+"t": "Nothing. It slipped away.",
+"d": 1.44
+}
+],
+"hShip": [
+{
+"f": "hShip1",
+"who": "marrin",
+"t": "They have hit one of ours!",
+"d": 1.45
+}
+],
+"hUp": [
+{
+"f": "hUp1",
+"who": "marrin",
+"t": "It is coming up! Ram it, Captain!",
+"d": 2.0
+}
+],
+"hWon": [
+{
+"f": "hWon1",
+"who": "marrin",
+"t": "That is the end of it. Well done, Captain.",
+"d": 2.25
+}
+],
+"hLost": [
+{
+"f": "hLost1",
+"who": "marrin",
+"t": "That was the last of the convoy, Captain.",
+"d": 2.2
+}
+],
+"hSafe": [
+{
+"f": "hSafe1",
+"who": "marrin",
+"t": "The convoy is through. But that submarine got away.",
+"d": 2.67
+}
+],
+"hSunk": [
+{
+"f": "hSunk1",
+"who": "marrin",
+"t": "We are going down! Abandon ship!",
+"d": 1.83
+}
 ]
 }
